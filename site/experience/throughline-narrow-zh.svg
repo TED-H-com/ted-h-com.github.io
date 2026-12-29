@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 966" width="360" height="966" role="img" aria-labelledby="tln-title tln-desc" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<style>.n{fill:#FAF9F4;stroke:#CFCDC3;stroke-width:1.2}.a{font-size:14px;font-weight:600;fill:#111D19}.r{font-size:12px;fill:#5C6660}.l{font-size:13px;fill:#111D19}.e{fill:none;stroke:#E0603F;stroke-width:1.6}.t{fill:#E0603F}</style>
+<title id="tln-title">以前做的事，和 2026 年用 AI Agent 做的東西有什麼關係？</title>
+<desc id="tln-desc">LPMud 遊戲伺服器，大學時期 → 心跳 → 長時間跑的 Agent; 維運公司的系統 → 用管公司的方式 → 在 ERP 上營運 Agent; 維運公司的系統 → AI 治理 → Control AI Chat; 維運公司的系統 → 機器管控 → AI-Intune; 維運公司的系統 → 資安檢查 → ai-security-scanner</desc>
+<text x="12" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#287558">方法從哪裡來</text>
+<rect x="12" y="256" width="336" height="274" rx="14" fill="none" stroke="#B9B7AD" stroke-width="1.2" stroke-dasharray="5 5" stroke-dashoffset="8.5177"/>
+<text x="26" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#287558">維運公司的系統</text>
+<path d="M28 530V924" class="e"/>
+<path d="M52 104V149" class="e"/>
+<path d="M52 160l-5 -11h10z" class="t"/>
+<text x="66" y="131" class="l">心跳</text>
+<path d="M28 606H53" class="e"/>
+<path d="M64 606l-11 -5v10z" class="t"/>
+<text x="64" y="567" class="l">用管公司的方式</text>
+<path d="M28 712H53" class="e"/>
+<path d="M64 712l-11 -5v10z" class="t"/>
+<text x="64" y="673" class="l">AI 治理</text>
+<path d="M28 818H53" class="e"/>
+<path d="M64 818l-11 -5v10z" class="t"/>
+<text x="64" y="779" class="l">機器管控</text>
+<path d="M28 924H53" class="e"/>
+<path d="M64 924l-11 -5v10z" class="t"/>
+<text x="64" y="885" class="l">資安檢查</text>
+<rect x="12" y="44" width="336" height="60" rx="10" class="n"/>
+<text x="26" y="68" class="a">LPMud 遊戲伺服器，大學時期</text>
+<text x="26" y="89" class="r">巫師，後來管理主機</text>
+<rect x="26" y="296" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="320" class="a">製造業系統，2010 至 2019</text>
+<text x="40" y="341" class="r">濕紙巾製造商的 ERP、MES、CRM、BI</text>
+<rect x="26" y="376" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="400" class="a">資安維運，2021 至今</text>
+<text x="40" y="421" class="r">石化製造商的 SIEM、SOC、EDR</text>
+<rect x="26" y="456" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="480" class="a">身分與 Microsoft 365，2021 至今</text>
+<text x="40" y="501" class="r">Entra ID、Intune、SharePoint Online、Teams</text>
+<rect x="12" y="160" width="336" height="60" rx="10" class="n"/>
+<text x="26" y="184" class="a">長時間跑的 Agent</text>
+<text x="26" y="205" class="r">有心跳，事情才會一直往前走</text>
+<rect x="64" y="576" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="600" class="a">在 ERP 上營運 Agent</text>
+<text x="78" y="621" class="r">Agent 是員工，任務是工單</text>
+<rect x="64" y="682" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="706" class="a">Control AI Chat</text>
+<text x="78" y="727" class="r">誰能用哪個模型、能花多少</text>
+<rect x="64" y="788" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="812" class="a">AI-Intune</text>
+<text x="78" y="833" class="r">管跑 AI 開發助理的機器</text>
+<rect x="64" y="894" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="918" class="a">ai-security-scanner</text>
+<text x="78" y="939" class="r">把掃描證據整理成一份報告</text>
+</svg>

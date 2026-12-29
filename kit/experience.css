@@ -1,0 +1,198 @@
+
+/* experience: the career page at /experience/ (appended after hub.css).
+   It reuses the hub's hero, panel, section and heading rules and adds only the
+   vertical list of employers, roles and projects. */
+.xp-page .hero { min-height: 0; padding: 86px 0 76px; }
+
+.xp-page h1.xp-name {
+  margin-bottom: 20px;
+  font-size: clamp(2.9rem, 6vw, 5.4rem);
+}
+
+.xp-page .hero-copy > p { margin-bottom: 14px; }
+
+.xp-location {
+  margin-bottom: 28px;
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+a.xp-glance { color: inherit; text-decoration: none; }
+
+.xp-section { padding: 84px 0; }
+.xp-section .section-heading { margin-bottom: 40px; }
+
+.xp-page h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+.xp-page h2.lang-zh { font-size: clamp(1.85rem, 3.2vw, 2.7rem); }
+
+.xp-prose { max-width: 780px; }
+.xp-prose p { margin-bottom: 18px; color: var(--ink-soft); font-size: 1.08rem; }
+
+.xp-figure {
+  margin: 0 0 30px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper-strong);
+}
+
+.xp-figure img { display: block; width: 100%; height: auto; }
+.xp-stacked { display: none; max-width: 440px; margin: 0 auto; }
+
+.xp-points {
+  max-width: 780px;
+  margin: 0;
+  padding-left: 1.15em;
+  color: var(--ink-soft);
+}
+
+.xp-points li { margin-bottom: 8px; }
+
+.xp-org {
+  display: grid;
+  grid-template-columns: minmax(0, 0.34fr) minmax(0, 1fr);
+  gap: 20px 56px;
+  padding: 38px 0;
+  border-top: 1px solid var(--line);
+}
+
+.xp-org:last-child { padding-bottom: 0; }
+
+.xp-org-head h3 {
+  margin: 0 0 8px;
+  font-size: 1.32rem;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.xp-org-head { position: sticky; top: 104px; align-self: start; }
+
+.xp-meta {
+  color: var(--ink-faint);
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.xp-dot { margin: 0 0.5em; }
+
+.xp-role {
+  position: relative;
+  padding: 0 0 34px 26px;
+  border-left: 2px solid var(--line);
+}
+
+.xp-role:last-child { padding-bottom: 0; }
+
+.xp-role::before {
+  position: absolute;
+  top: 6px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--kicker);
+  border-radius: 50%;
+  background: var(--paper);
+  content: "";
+}
+
+.xp-role h4 {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.xp-body { margin-top: 14px; color: var(--ink-soft); font-size: 0.96rem; }
+.xp-body p { margin-bottom: 12px; }
+.xp-body ul { margin: 0 0 12px; padding-left: 1.15em; }
+.xp-body li { margin-bottom: 7px; }
+.xp-body > :last-child { margin-bottom: 0; }
+
+.xp-pgroup { margin-bottom: 44px; }
+.xp-pgroup:last-child { margin-bottom: 0; }
+
+.xp-pgroup > h3 {
+  margin: 0 0 14px;
+  color: var(--kicker);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.xp-project {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper-strong);
+}
+
+.xp-project + .xp-project { margin-top: 10px; }
+
+.xp-project summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding: 17px 22px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.xp-project summary::-webkit-details-marker { display: none; }
+.xp-project summary:focus-visible { outline: 3px solid var(--signal); outline-offset: 2px; border-radius: 14px; }
+
+.xp-pname { font-size: 1.02rem; font-weight: 750; letter-spacing: -0.015em; }
+.xp-pname::before { display: inline-block; width: 1.1em; color: var(--kicker); content: "+"; }
+.xp-project[open] .xp-pname::before { content: "\2212"; }
+
+.xp-project .xp-body { margin: 0; padding: 0 22px 20px 45px; max-width: 860px; }
+.xp-more { margin: 0; padding: 0 22px 20px 45px; font-size: 0.88rem; font-weight: 750; }
+.xp-more a { text-decoration: none; }
+.xp-more a:hover { text-decoration: underline; }
+
+.xp-item { padding: 26px 0; border-top: 1px solid var(--line); max-width: 860px; }
+.xp-item h3 { margin: 0 0 6px; font-size: 1.14rem; line-height: 1.3; letter-spacing: -0.02em; }
+
+.xp-essays { margin: 0; padding: 0; list-style: none; max-width: 860px; }
+.xp-essay { padding: 22px 0; border-top: 1px solid var(--line); }
+.xp-essay-title { font-size: 1.14rem; font-weight: 750; letter-spacing: -0.02em; text-decoration: none; }
+.xp-essay-title:hover { text-decoration: underline; }
+.xp-essay .xp-meta { margin: 6px 0; }
+.xp-essay p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; }
+
+.xp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.xp-chips li {
+  padding: 8px 15px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper-strong);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+@media (max-width: 980px) {
+  .xp-org { grid-template-columns: 1fr; gap: 18px; }
+  .xp-org-head { position: static; }
+  .xp-wide { display: none; }
+  .xp-stacked { display: block; }
+}
+
+@media (max-width: 620px) {
+  .xp-section { padding: 60px 0; }
+  .xp-figure { padding: 14px; }
+  .xp-project .xp-body, .xp-more { padding-left: 22px; }
+}

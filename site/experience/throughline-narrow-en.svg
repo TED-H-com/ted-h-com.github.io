@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 966" width="360" height="966" role="img" aria-labelledby="tln-title tln-desc" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<style>.n{fill:#FAF9F4;stroke:#CFCDC3;stroke-width:1.2}.a{font-size:14px;font-weight:600;fill:#111D19}.r{font-size:12px;fill:#5C6660}.l{font-size:13px;fill:#111D19}.e{fill:none;stroke:#E0603F;stroke-width:1.6}.t{fill:#E0603F}</style>
+<title id="tln-title">How does the earlier work connect to what Ted builds with AI agents in 2026?</title>
+<desc id="tln-desc">LPMud game server, university years → heartbeat → Long-running agents; RUNNING COMPANY SYSTEMS → managed like a company → Agents on an ERP; RUNNING COMPANY SYSTEMS → AI governance → Control AI Chat; RUNNING COMPANY SYSTEMS → machine control → AI-Intune; RUNNING COMPANY SYSTEMS → security checks → ai-security-scanner</desc>
+<text x="12" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#287558">WHERE THE METHOD COMES FROM</text>
+<rect x="12" y="256" width="336" height="274" rx="14" fill="none" stroke="#B9B7AD" stroke-width="1.2" stroke-dasharray="5 5" stroke-dashoffset="8.5177"/>
+<text x="26" y="281" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#287558">RUNNING COMPANY SYSTEMS</text>
+<path d="M28 530V924" class="e"/>
+<path d="M52 104V149" class="e"/>
+<path d="M52 160l-5 -11h10z" class="t"/>
+<text x="66" y="131" class="l">heartbeat</text>
+<path d="M28 606H53" class="e"/>
+<path d="M64 606l-11 -5v10z" class="t"/>
+<text x="64" y="567" class="l">managed like a company</text>
+<path d="M28 712H53" class="e"/>
+<path d="M64 712l-11 -5v10z" class="t"/>
+<text x="64" y="673" class="l">AI governance</text>
+<path d="M28 818H53" class="e"/>
+<path d="M64 818l-11 -5v10z" class="t"/>
+<text x="64" y="779" class="l">machine control</text>
+<path d="M28 924H53" class="e"/>
+<path d="M64 924l-11 -5v10z" class="t"/>
+<text x="64" y="885" class="l">security checks</text>
+<rect x="12" y="44" width="336" height="60" rx="10" class="n"/>
+<text x="26" y="68" class="a">LPMud game server, university years</text>
+<text x="26" y="89" class="r">developer, then server administrator</text>
+<rect x="26" y="296" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="320" class="a">Manufacturing systems, 2010 to 2019</text>
+<text x="40" y="341" class="r">ERP, MES, CRM and BI at a wet-wipes maker</text>
+<rect x="26" y="376" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="400" class="a">Security operations, since 2021</text>
+<text x="40" y="421" class="r">SIEM, SOC and EDR at a petrochemical maker</text>
+<rect x="26" y="456" width="308" height="60" rx="10" class="n"/>
+<text x="40" y="480" class="a">Identity and Microsoft 365, since 2021</text>
+<text x="40" y="501" class="r">Entra ID, Intune, SharePoint Online, Teams</text>
+<rect x="12" y="160" width="336" height="60" rx="10" class="n"/>
+<text x="26" y="184" class="a">Long-running agents</text>
+<text x="26" y="205" class="r">a heartbeat keeps the work moving</text>
+<rect x="64" y="576" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="600" class="a">Agents on an ERP</text>
+<text x="78" y="621" class="r">agents as employees, tasks as work orders</text>
+<rect x="64" y="682" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="706" class="a">Control AI Chat</text>
+<text x="78" y="727" class="r">who may use which model, at what cost</text>
+<rect x="64" y="788" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="812" class="a">AI-Intune</text>
+<text x="78" y="833" class="r">manages machines that run AI coding agents</text>
+<rect x="64" y="894" width="284" height="60" rx="10" class="n"/>
+<text x="78" y="918" class="a">ai-security-scanner</text>
+<text x="78" y="939" class="r">scanner evidence combined into one report</text>
+</svg>
