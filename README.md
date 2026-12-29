@@ -2,11 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-29 bilingual case studies covering 28 public projects and a FreeTWAI collaboration. Reviewed on 24 December 2026.
-
-[Career and selected work](https://teddashh.github.io/experience/?lang=en) follows Ted’s work in manufacturing, enterprise IT, cybersecurity and independent software. The home page features Control AI Chat, AI-Intune and Training System.
-
-Each project has a problem, design decision, result, and scope in `kit/cases.json`. Six examples pair reader and technical diagrams with source references in `kit/workflows.json`.
+The directory of Ted Huang's 23 original public projects, with current scope, status and links, reviewed on 23 October 2026.
 
 **Live:** https://ted-h-com.github.io/ · **Personal mirror:** https://teddashh.github.io/
 

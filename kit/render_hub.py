@@ -34,9 +34,8 @@ from pathlib import Path
 KIT = Path(__file__).resolve().parent
 sys.path.insert(0, str(KIT))
 
-import experience
-import case_pages as C
 import render as R  # noqa: E402
+import render_experience as XP  # noqa: E402
 
 SITE_ROOT = R.SITE_ROOT
 HUB_URL = f"{SITE_ROOT}/"
@@ -66,8 +65,6 @@ def validate(hub: dict) -> list[str]:
     for group in hub.get("groups", []):
         for project in group.get("projects", []):
             slug = project.get("slug")
-            if not slug or not REPO_PART.fullmatch(slug) or slug in (".", ".."):
-                problems.append(f"invalid slug: {slug}")
             if slug in seen:
                 problems.append(f"duplicate project {slug}")
             seen.add(slug)
@@ -86,14 +83,29 @@ def validate(hub: dict) -> list[str]:
             problems.append(f"moved: {repo!r} must be owner/name")
         elif name in seen:
             problems.append(f"moved: {name} is in the directory, set its repo instead")
-    for slug in hub.get("selected", []):
-        if slug not in seen:
-            problems.append(f"selected project {slug} is missing")
     problems.extend(R.validate_flows(hub))
     return problems
 
 
 REPO_PART = re.compile(r"[A-Za-z0-9._-]+")
+
+
+def validate_text(data, label: str) -> list[str]:
+    """The text rules of validate(), for any other JSON that ends up on a page."""
+    problems: list[str] = []
+    for path, text in R.walk_strings(data):
+        for char, name in R.BANNED_DASHES.items():
+            if char in text:
+                problems.append(f"{label}{path}: contains an {name} ({char!r})")
+        lowered = text.lower()
+        for term in R.PRIVATE_TERMS:
+            if term in lowered:
+                problems.append(f"{label}{path}: mentions a private or employer term {term!r}")
+        if path.endswith(".zh") or ".zh[" in path or ".zh." in path:
+            bad = sorted({c for c in text if c in R.SIMPLIFIED_ONLY})
+            if bad:
+                problems.append(f"{label}{path}: Simplified-only characters {''.join(bad)!r}")
+    return problems
 
 
 STATUS = {
@@ -160,13 +172,11 @@ def per_lang_link(urls: dict, label: dict, cls: str = "") -> str:
 def render_card(project: dict) -> str:
     """Renders the HTML for an individual project tile on the hub page."""
     slug = project["slug"]
-    urls = C.route(slug)
+    urls = project_pages(project)
     status = project["status"]
     status_html = R.bi(STATUS[status], "span", f"project-status{' is-active' if status == 'active' else ''}")
     name = {"en": project["name"], "zh": project.get("name_zh", project["name"])}
     links = [per_lang_link(urls, {"en": "Project page →", "zh": "專案介紹 →"})]
-    if "/cases/" not in project_pages(project)["en"]:
-        links.append(per_lang_link(project_pages(project), {"en": "Project site", "zh": "專案網站"}))
     links.append(f'<a href="https://github.com/{project_repo(project)}">GitHub</a>')
     for link in project.get("links", []):
         links.append(R.anchor(link))
@@ -175,18 +185,20 @@ def render_card(project: dict) -> str:
         f'<div class="project-head"><img src="tiles/{R.href(slug)}.svg" alt="" width="44" height="44" loading="lazy">'
         f'<div><h3>{per_lang_link(urls, name)}</h3>{status_html}</div></div>'
         f'{R.bi(project["line"], "p")}'
+        f'<div class="project-stack">{R.inline(project["stack"])}</div>'
         f'<div class="project-links">{"".join(links)}</div>'
         f"</article>"
     )
 
 
 def render_group_flow(flow: dict) -> str:
-    """Introduce a group with a scenario and a link to the version reviewed."""
+    """A diagram that opens a project group: drawn in the group's band, above its heading,
+    with a short rule between the diagram and the projects."""
     return (
         f'<div class="section group-flow" id="{html.escape(flow["id"])}">'
         f'{R.heading({"title": flow["heading"], "intro": flow["intro"]})}'
         f'{R.render_flow_figure(flow, "en")}{R.render_flow_figure(flow, "zh")}'
-        f'{C.source(flow.get("project"))}</div>'
+        f'<hr class="group-rule"></div>'
     )
 
 
@@ -210,13 +222,15 @@ def render_hub(hub: dict) -> str:
     if any(isinstance(item, dict) and not item.get("after") and not item.get("group")
            for item in (hub.get("flows") or [])):
         nav_links.append(f'<a href="#how">{R.bi({"en": "How it works", "zh": "運作方式"})}</a>')
+    if hub.get("_experience"):
+        nav_links.append(f'<a href="experience/">{R.bi({"en": "Experience", "zh": "經歷"})}</a>')
     nav = "".join(nav_links)
 
     # hero visual: one row per group with its project count
     stack_cards = "".join(
-        f'<a class="stack-card" href="#{g["id"]}"><span class="stack-icon">{i:02d}</span>'
+        f'<div class="stack-card"><span class="stack-icon">{i:02d}</span>'
         f'<span>{R.bi(g["title_short"], "strong")}<small>{R.bi(g["summary"])}</small></span>'
-        f'<span class="stack-status">{len(g["projects"])}</span></a>'
+        f'<span class="stack-status">{len(g["projects"])}</span></div>'
         for i, g in enumerate(groups, 1)
     )
     visual_html = (
@@ -240,16 +254,6 @@ def render_hub(hub: dict) -> str:
         + f"</div>{visual_html}</section>"
     ]
 
-    projects = {p["slug"]: p for group in groups for p in group["projects"]}
-    selected = hub.get("selected", [])
-    if selected:
-        featured = "".join(
-            f'<div>{R.anchor({"href": C.route(slug), "label": projects[slug]["name"] + " →"}, "pick")}'
-            f'{R.bi(projects[slug]["line"], "p")}</div>' for slug in selected)
-        parts.append(f'<section class="section featured" id="selected">'
-                     f'<h2>{C.bi("Selected software", "軟體選作")}</h2>'
-                     f'<div class="project-grid">{featured}</div></section>')
-
     stats = [dict(s, value=fill(s["value"])) for s in hub.get("stats", [])]
     if stats:
         cells = "".join(
@@ -270,13 +274,11 @@ def render_hub(hub: dict) -> str:
     about = hub.get("about")
     if about:
         quote = R.bi(about["quote"], "blockquote", "quote") if about.get("quote") else ""
-        parts.insert(1,
+        parts.append(
             f'<section class="band" id="about"><div class="section problem-grid"><div>'
             f'<div class="section-kicker">{R.bi(about["kicker"])}</div>'
             f'{R.bi(about["title"], "h2")}'
             + "".join(R.bi(p, "p") for p in about["body"])
-            + R.anchor({"href": {"en":"/experience/?lang=en#manufacturing","zh":"/experience/?lang=zh-TW#manufacturing"},
-                        "label": {"en":"Manufacturing experience →","zh":"製造業經歷 →"}})
             + f"</div>{quote}</div></section>"
         )
 
@@ -290,7 +292,7 @@ def render_hub(hub: dict) -> str:
         "description": desc_en,
         "author": {"@type": "Person", "name": "Ted Huang", "url": "https://www.ted-h.com"},
         "hasPart": [
-            {"@type": "SoftwareSourceCode", "name": p["name"], "url": HUB_URL + "cases/" + p["slug"] + "/",
+            {"@type": "SoftwareSourceCode", "name": p["name"], "url": absolute(project_pages(p)["en"]),
              "codeRepository": f"https://github.com/{project_repo(p)}"}
             for g in groups for p in g["projects"]
         ],
@@ -425,6 +427,7 @@ PAGES_WORKFLOW = R.PAGES_WORKFLOW
 # Appended to styles.css only when a flow opens a project group.
 GROUP_FLOW_CSS = """
 /* A diagram that opens a project group sits in the group's band, above its
+   heading, with a short rule between the diagram and the projects. */
 .group-flow { padding-bottom: 0; }
 .group-flow + .group { padding-top: 0; }
 
@@ -464,15 +467,19 @@ def main(argv: list[str]) -> int:
         for p in problems:
             print("  -", p)
         return 1
-    cases = json.loads((KIT / "cases.json").read_text(encoding="utf-8"))
-    for group in hub["groups"]:
-        for p in group["projects"]:
-            slug = p["slug"]
-            for key in C.FIELDS:
-                pair = cases.get(slug, {}).get(key, {})
-                if not R.is_bi(pair) or not all(pair[lang].strip() for lang in ("en", "zh")):
-                    print(f"cases.json: {slug} needs bilingual {key}")
-                    return 1
+    # The Experience page is optional. Its text and drawings live under kit/ because the
+    # personal host copies only hub.json, the READMEs, LICENSE and kit/ from this repository.
+    xp_path = root / "kit" / "experience.json"
+    xp = json.loads(xp_path.read_text(encoding="utf-8")) if xp_path.exists() else None
+    if xp:
+        # The Experience page follows the same text rules as hub.json.
+        xp_problems = validate_text(xp, "kit/experience.json")
+        if xp_problems:
+            print(f"kit/experience.json: {len(xp_problems)} problem(s)")
+            for p in xp_problems:
+                print("  -", p)
+            return 1
+    hub["_experience"] = bool(xp)
     page = render_hub(hub)
     if check_only:
         print("hub.json: ok (check only)")
@@ -488,7 +495,8 @@ def main(argv: list[str]) -> int:
         css += R.flow_map(pal)
     if any(isinstance(flow, dict) and flow.get("group") for flow in hub.get("flows") or []):
         css += GROUP_FLOW_CSS
-    css += (KIT / "professional.css").read_text(encoding="utf-8")
+    if xp:
+        css += (KIT / "experience.css").read_text(encoding="utf-8")
     (site / "styles.css").write_text(css, encoding="utf-8")
     shutil.copyfile(KIT / "lang.js", site / "lang.js")
     shutil.copyfile(KIT / "app.js", site / "app.js")
@@ -497,6 +505,11 @@ def main(argv: list[str]) -> int:
         shutil.copyfile(KIT / "flow.css", site / "flow.css")
     (site / "index.html").write_text(page, encoding="utf-8")
     (site / "404.html").write_text(render_404(hub), encoding="utf-8")
+    if xp:
+        (site / "experience").mkdir()
+        (site / "experience" / "index.html").write_text(XP.render_experience(hub, xp, SITE_ROOT), encoding="utf-8")
+        for name in XP.DRAWING_FILES:
+            shutil.copyfile(root / "kit" / "experience" / name, site / "experience" / name)
     moved = moved_pages(hub)
     if moved:
         origins = {slug: origin for slug, (_, origin) in sorted(moved.items())}
@@ -507,21 +520,11 @@ def main(argv: list[str]) -> int:
     (site / "logo.svg").write_text(R.logo_svg(hub["mark"], pal, 48), encoding="utf-8")
     (site / "favicon.svg").write_text(R.logo_svg(hub["mark"], pal, 64), encoding="utf-8")
     (site / ".nojekyll").write_text("", encoding="utf-8")
-    (site / "experience").mkdir()
-    career = experience.career(SITE_ROOT, CSP, {p["slug"]: p for g in hub["groups"] for p in g["projects"]})
-    (site / "experience" / "index.html").write_text(career, encoding="utf-8")
-    urls = [HUB_URL, HUB_URL + "experience/"]
+    urls = [HUB_URL] + ([HUB_URL + "experience/"] if xp else [])
     for group in hub["groups"]:
         for project in group["projects"]:
             ppal = R.palette_of({"palette": project["palette"]})
             (site / "tiles" / f'{project["slug"]}.svg').write_text(R.logo_svg(project["mark"], ppal, 44), encoding="utf-8")
-            slug = project["slug"]
-            folder = site / "cases" / slug
-            folder.mkdir(parents=True)
-            study = C.content(project, cases[slug], group, project_pages(project), project_repo(project),
-                              STATUS[project["status"]], SITE_ROOT, hub.get("verified", ""), CSP)
-            (folder / "index.html").write_text(study, encoding="utf-8")
-            urls.append(HUB_URL + "cases/" + slug + "/")
             page_url = project_pages(project)["en"]
             if page_url.startswith("/"):  # a sitemap lists only pages on this site
                 urls.append(SITE_ROOT + page_url)

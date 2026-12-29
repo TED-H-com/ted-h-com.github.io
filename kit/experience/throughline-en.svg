@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-labelledby="tl-title tl-desc" font-family="system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif">
+<style>.n{fill:#FAF9F4;stroke:#CFCDC3;stroke-width:1.2}.a{font-size:15px;font-weight:600;fill:#111D19}.r{font-size:12.5px;fill:#5C6660}.l{text-anchor:middle;font-size:13px;fill:#111D19}.h{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1.2px;fill:#287558}.e{fill:none;stroke:#E0603F;stroke-width:1.6}.t{fill:#E0603F}</style>
+<title id="tl-title">How does the earlier work connect to what Ted builds with AI agents in 2026?</title>
+<desc id="tl-desc">LPMud game server, university years → heartbeat → Long-running agents; RUNNING COMPANY SYSTEMS → managed like a company → Agents on an ERP; RUNNING COMPANY SYSTEMS → AI governance → Control AI Chat; RUNNING COMPANY SYSTEMS → machine control → AI-Intune; RUNNING COMPANY SYSTEMS → security checks → ai-security-scanner</desc>
+<text x="20" y="36" class="h">WHERE THE METHOD COMES FROM</text>
+<text x="760" y="36" class="h">WHERE IT IS USED IN 2026</text>
+<rect x="20" y="162" width="408" height="336" rx="14" fill="none" stroke="#B9B7AD" stroke-width="1.2" stroke-dasharray="5 5.2222" stroke-dashoffset="3.62"/>
+<text x="38" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="1" fill="#287558">RUNNING COMPANY SYSTEMS</text>
+<path d="M384 100H749" class="e"/>
+<path d="M760 100l-11 -5v10z" class="t"/>
+<text x="566.5" y="93" class="l">heartbeat</text>
+<path d="M428 192H749" class="e"/>
+<path d="M760 192l-11 -5v10z" class="t"/>
+<text x="588.5" y="185" class="l">managed like a company</text>
+<path d="M428 284H749" class="e"/>
+<path d="M760 284l-11 -5v10z" class="t"/>
+<text x="588.5" y="277" class="l">AI governance</text>
+<path d="M428 376H749" class="e"/>
+<path d="M760 376l-11 -5v10z" class="t"/>
+<text x="588.5" y="369" class="l">machine control</text>
+<path d="M428 468H749" class="e"/>
+<path d="M760 468l-11 -5v10z" class="t"/>
+<text x="588.5" y="461" class="l">security checks</text>
+<rect x="64" y="68" width="320" height="64" rx="10" class="n"/>
+<text x="82" y="94" class="a">LPMud game server, university years</text>
+<text x="82" y="115" class="r">developer, then server administrator</text>
+<rect x="64" y="206" width="320" height="64" rx="10" class="n"/>
+<text x="82" y="232" class="a">Manufacturing systems, 2010 to 2019</text>
+<text x="82" y="253" class="r">ERP, MES, CRM and BI at a wet-wipes maker</text>
+<rect x="64" y="298" width="320" height="64" rx="10" class="n"/>
+<text x="82" y="324" class="a">Security operations, since 2021</text>
+<text x="82" y="345" class="r">SIEM, SOC and EDR at a petrochemical maker</text>
+<rect x="64" y="390" width="320" height="64" rx="10" class="n"/>
+<text x="82" y="416" class="a">Identity and Microsoft 365, since 2021</text>
+<text x="82" y="437" class="r">Entra ID, Intune, SharePoint Online, Teams</text>
+<rect x="760" y="68" width="340" height="64" rx="10" class="n"/>
+<text x="778" y="94" class="a">Long-running agents</text>
+<text x="778" y="115" class="r">a heartbeat keeps the work moving</text>
+<rect x="760" y="160" width="340" height="64" rx="10" class="n"/>
+<text x="778" y="186" class="a">Agents on an ERP</text>
+<text x="778" y="207" class="r">agents as employees, tasks as work orders</text>
+<rect x="760" y="252" width="340" height="64" rx="10" class="n"/>
+<text x="778" y="278" class="a">Control AI Chat</text>
+<text x="778" y="299" class="r">who may use which model, at what cost</text>
+<rect x="760" y="344" width="340" height="64" rx="10" class="n"/>
+<text x="778" y="370" class="a">AI-Intune</text>
+<text x="778" y="391" class="r">manages machines that run AI coding agents</text>
+<rect x="760" y="436" width="340" height="64" rx="10" class="n"/>
+<text x="778" y="462" class="a">ai-security-scanner</text>
+<text x="778" y="483" class="r">scanner evidence combined into one report</text>
+</svg>

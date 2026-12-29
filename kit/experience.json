@@ -1,597 +1,1797 @@
 {
-  "title": {
-    "en": "Ted Huang · Career and selected work",
-    "zh": "Ted Huang · 職涯與代表案例"
+ "as_of": "2026-12-29",
+ "title": {
+  "en": "Experience",
+  "zh": "經歷"
+ },
+ "name": "Ted Huang",
+ "headline": {
+  "en": "I build and secure the systems companies run on, and now I manage AI agents the way I'd manage a company.",
+  "zh": "我替企業建系統、守系統，現在用管公司的方式管 AI Agent。"
+ },
+ "location": {
+  "en": "New Jersey, United States",
+  "zh": "美國紐澤西州"
+ },
+ "links": [
+  {
+   "label": {
+    "en": "LinkedIn",
+    "zh": "LinkedIn"
+   },
+   "href": "https://www.linkedin.com/in/teddashh"
   },
-  "headline": {
-    "en": "Manufacturing, cybersecurity, and applied AI",
-    "zh": "製造資訊、企業資安與 AI 應用"
+  {
+   "label": {
+    "en": "GitHub",
+    "zh": "GitHub"
+   },
+   "href": "https://github.com/teddashh"
+  },
+  {
+   "label": {
+    "en": "Project directory",
+    "zh": "專案目錄"
+   },
+   "href": "https://teddashh.github.io/"
+  },
+  {
+   "label": {
+    "en": "Essays",
+    "zh": "文章"
+   },
+   "href": "#writing"
+  }
+ ],
+ "about": {
+  "heading": {
+   "en": "About",
+   "zh": "簡介"
+  },
+  "body": [
+   {
+    "en": "I ran IT at a wet-wipes manufacturer for nine years. The company had no dedicated IT person when I joined, and I left as Director of IT & Organization Development. In those years I built its ERP, MES, CRM and BI, one system at a time.",
+    "zh": "我在一家濕紙巾製造廠做了九年 IT，進去時公司還沒有專任的 IT，離開時是資訊暨組織發展主管，那幾年把 ERP、MES、CRM、BI 一套一套建起來。"
+   },
+   {
+    "en": "In 2021 I joined a petrochemical manufacturer on the infrastructure team and later moved into security, where I run the day-to-day program at headquarters and secure and roll out Microsoft 365.",
+    "zh": "2021 年進一家石化製造商，從基礎架構團隊做起，後來專做資安，在總部負責資安的日常運作，還有 Microsoft 365 的安全和導入。"
+   },
+   {
+    "en": "In 2026 I went back to writing code, this time with AI agents, and I manage them the way I'd manage a company's systems. The tools are open source and I write up what I learn.",
+    "zh": "2026 年我回頭寫程式，這次和 AI Agent 一起寫，工具開源，心得寫成文章。管 Agent 用的還是管公司系統的那一套。"
+   }
+  ]
+ },
+ "throughline": {
+  "heading": {
+   "en": "Earlier work, and where it is used in 2026",
+   "zh": "以前做的事，2026 年用在哪裡"
   },
   "lead": {
-    "en": "In 2003 I built a website to sell musical instruments. I took the product photos and set up payments. More than a decade later, working across three manufacturing plants, I had a harder question to answer. Could we deliver what we had sold, on the date we had promised?",
-    "zh": "2003 年，我架了一個賣樂器的網站，自己拍商品照、設計下單和付款流程。十多年後，我在三座工廠之間規劃企業系統，得回答更難的問題。接下這張訂單後，哪座廠有料、有產能，能在答應客戶的那天交貨？"
+   "en": "Each arrow runs from earlier work to the place where the same method is used in 2026. The last three points are not drawn.",
+   "zh": "每一條箭頭，都從以前做的事指向 2026 年用到同一套做法的地方。最後三點圖上沒有畫。"
   },
-  "intro": {
-    "en": "I led the technical design of our ERP and worked with six departments to choose the measures executives would use to judge performance. Today I manage cybersecurity work across manufacturing sites and develop AI software independently. When an assistant recommends an action, I want the person making the decision to be able to check the source, understand the permissions and verify the result.",
-    "zh": "我負責 ERP 的技術架構，和六個部門挑出經營團隊用來檢視績效的指標。現在我負責跨廠資安，工作之餘也自己開發 AI 軟體。如果助理建議放行一筆作業，我希望負責的人可以查到它依據哪一筆紀錄、誰有權核准，以及執行後的結果。"
+  "img": {
+   "en": "throughline-{skin}-en.svg",
+   "zh": "throughline-{skin}-zh.svg"
   },
-  "sections": [
-    {
-      "id": "manufacturing",
-      "era": {
-        "en": "July 2010 – December 2019",
-        "zh": "2010 年 7 月至 2019 年 12 月"
-      },
-      "title": {
-        "en": "Diamond Wipes International",
-        "zh": "Diamond Wipes International"
-      },
-      "role": {
-        "en": "Chino, California · As the company’s first dedicated IT employee, I started by supporting two plants. I went on to lead the IT team and take responsibility for enterprise systems and organizational development.",
-        "zh": "美國加州 Chino · 2010 年加入時，我是公司第一位專職資訊人員。先後負責資訊維運、團隊管理、企業系統規劃與組織發展。"
-      },
-      "items": [
-        {
-          "id": "specialist",
-          "title": {
-            "en": "July 2010 – July 2015 · IT Supervisor / Specialist",
-            "zh": "2010 年 7 月至 2015 年 7 月 · 資訊專員、資訊督導"
-          },
-          "body": {
-            "en": "Before joining Diamond Wipes, I worked in a warehouse. When I took the company’s first dedicated IT position, I supported about 100 office users at two plants. Alongside day-to-day support, I worked with employees and suppliers to establish IT policies and set up the network domain, user accounts, email, plant-wide Wi-Fi, badge access, phones and time clocks.",
-            "zh": "到 Diamond Wipes 之前，我在倉庫工作過。剛進公司時，兩座廠有約 100 位辦公室使用者，還沒有專職資訊人員。我一邊處理同事的報修，一邊和使用者、供應商建立資訊管理規範，從網域、帳號、郵件、廠區無線網路，到門禁、電話和打卡系統，逐項建置。"
-          },
-          "links": []
-        },
-        {
-          "id": "supervisor",
-          "title": {
-            "en": "Building a team to support a third plant",
-            "zh": "從一個人的資訊部門到支援三座工廠"
-          },
-          "body": {
-            "en": "I became IT supervisor in January 2014. As the company grew from two plants to three and from 100 to 150 users, I supervised four IT staff and began attending management meetings. I reviewed costs, allocated work and managed software licenses. We documented assets, training and operating procedures, and I introduced Lean practices and 5S to our department.",
-            "zh": "公司從兩座廠擴至三座廠，支援人數也從 100 人增至 150 人。2014 年 1 月升任資訊督導後，我帶領四名資訊同仁，開始參加管理會議，負責分派工作、檢視預算和管理軟體授權。我們把設備、教育訓練和標準作業程序的紀錄整理起來，也把我學過的精實管理和 5S 帶進資訊部門。"
-          },
-          "links": []
-        },
-        {
-          "id": "manager",
-          "title": {
-            "en": "July 2015 – December 2017 · Manager - IT/IS",
-            "zh": "2015 年 7 月至 2017 年 12 月 · 資訊與系統經理"
-          },
-          "body": {
-            "en": "As IT and systems manager, I had to account for the decisions behind a production plan. Which plant would make the order? Were the materials available? Which lots were on hold? I led the ERP architecture work. We designed the system to support scheduling for more than 100 machines across three plants. I worked with our project manager and consultants to map prepayments, blanket orders, individual releases and invoicing.",
-            "zh": "接手企業系統後，我得從訂單回頭檢查生產條件。哪一座廠能排得出產能？原料夠不夠？哪些批號還不能出貨？我負責 ERP 重新導入的技術架構，讓系統支援三座工廠、100 多台機器的生產排程，並和專案經理、外部顧問一起梳理從預付款項、框架訂單與分批叫貨到開立發票的流程。"
-          },
-          "links": [],
-          "detail": {
-            "en": "I worked with managers to decide which changes belonged in Salesforce, Dynamics NAV or Domo. An order, for instance, could first appear in a sales forecast, then become a production requirement and finally count toward on-time delivery. Within IT, I made service reliability, staff development and performance reviews part of how we ran the team.",
-            "zh": "同一張訂單，在業務預測裡是商機，進到工廠成了排程需求，出貨以後才算得出是否準時。我和各部門主管一起判斷，哪些工作在 Salesforce 完成，哪些由 Dynamics NAV 處理，到了 Domo 又該看哪個指標。帶領資訊團隊時，我也把服務品質、同仁的學習和績效檢討納入日常管理。"
-          }
-        },
-        {
-          "id": "leadership",
-          "title": {
-            "en": "December 2017 – December 2019 · Director - IT & Organization Development",
-            "zh": "2017 年 12 月至 2019 年 12 月 · 組織發展與資訊技術主管"
-          },
-          "body": {
-            "en": "I advised the owners and executive team on technology investments and organizational development. I set priorities across ERP, CRM, business intelligence and e-commerce, established measures for monthly board reviews and oversaw the marketing team and three brand websites. If a proposal saved one department time by asking another to repeat the work, I brought the teams back together to reconsider the process.",
-            "zh": "我向業主和經營團隊提出資訊投資與組織發展建議，決定 ERP、CRM、商業智慧和電商專案的優先順序，建立董事會每月檢視的績效指標，也負責行銷團隊與三個品牌網站的經營策略。遇到一個部門省了工、另一個部門卻要重做一次的提案，我會請雙方一起重新檢視流程。"
-          },
-          "links": [],
-          "detail": {
-            "en": "When a department had developed a useful tool, I brought the original developers into the integration work. I mentored an intern in designing performance measures, starting with an understanding of the manufacturing process. Our department also produced videos on Salesforce Lightning and shipping procedures for the national sales meeting.",
-            "zh": "反過來，如果部門同仁已經自己寫出好用的工具，我會找原來的開發者參與整合。帶實習生做績效分析時，我也先帶他認識製程，再討論一道工序該怎麼衡量。我們部門還為全國業務會議製作了 Salesforce Lightning 和出貨流程的教學影片。"
-          }
-        },
-        {
-          "id": "domo",
-          "title": {
-            "en": "Business intelligence for operating reviews and due diligence",
-            "zh": "Domo 經營分析與企業盡職調查"
-          },
-          "body": {
-            "en": "I led the Domo implementation across finance, operations, sales, HR, marketing and production. We narrowed a list of more than 500 candidate measures to fewer than 100. Different teams used those measures in different combinations, so we built more than 100 dashboards and KPI cards. We used native connectors, SQL and Domo’s ETL tools to bring together Dynamics NAV, Salesforce and internal records.",
-            "zh": "我主導財務、營運、業務、人資、行銷與生產六個部門導入 Domo。先和團隊從 500 多項候選指標中選出不到 100 項，再依部門和管理層的用途，製作合計 100 多份儀表板與指標卡。資料來自 Dynamics NAV、Salesforce 與內部資料庫，團隊用原生連接器、SQL 和 Domo 的資料轉換流程整合。"
-          },
-          "links": [],
-          "detail": {
-            "en": "A rise in sales led to different questions. Sales managers could examine product profitability and forecasts. Finance could compare divisional gross margins with receivables turnover and the cash conversion cycle. To investigate a delivery problem, operations could check downtime, yield, inventory accuracy and order lead times. The reports supported department reviews, monthly, quarterly and annual executive meetings, and due diligence ahead of a proposed sale.",
-            "zh": "同樣是營收增加，業務主管要看各產品線的獲利和接單預測，財務則要看應收帳款週轉、現金轉換週期與各事業單位的毛利。要追查交期，就得回頭比對停機時間、良率、庫存準確率與訂單履行時間。這些報表用於部門檢討、經營團隊的月會、季會及年度會議，也支援公司出售前的盡職調查。"
-          },
-          "period": {
-            "en": "July 2013 to July 2019",
-            "zh": "2013 年 7 月至 2019 年 7 月"
-          }
-        },
-        {
-          "id": "nav",
-          "title": {
-            "en": "An ERP implementation across plants with different production methods",
-            "zh": "Microsoft Dynamics NAV 跨廠生產規劃與帳務移轉"
-          },
-          "body": {
-            "en": "As IT Manager, I led the technical strategy and architecture for reimplementing Microsoft Dynamics NAV. Our project manager, an industrial engineer, coordinated the departments and schedule. Together we followed an order through sales and receivables, purchasing, production, inventory, warehousing and the general ledger. We worked with consultants to determine where configuration would suffice and where we needed custom development.",
-            "zh": "我擔任資訊經理時，負責 Microsoft Dynamics NAV 重新導入的技術策略與系統架構。具工業工程背景的專案經理負責協調進度與各部門需求。我們沿著一筆訂單，逐段梳理銷售與應收、採購、生產、庫存、倉儲及總帳如何銜接，再和外部顧問確認哪些需求能用現成功能處理，哪些需要客製。"
-          },
-          "links": [],
-          "detail": {
-            "en": "Two plants could make the same product using different materials and operations. We defined bills of materials and routings by plant so material requirements planning (MRP) reflected those differences. We supported first-in, first-out picking, lot holds and recall tracing. We also introduced license plate tracking for handling units and document notifications, and connected Magento and Amazon orders. Finance retained access to general ledger entries dating back to 2007.",
-            "zh": "即使是同一項產品，各廠也可能用不同的材料、走不同的製程。團隊依廠別建立物料清單和製程路線，讓物料需求規劃（MRP）反映各廠的做法。倉庫可以依先進先出原則揀料，針對特定批號暫停放行或追溯召回範圍。團隊也導入物流單元識別與文件通知，串接 Magento 和 Amazon 訂單。移轉完成後，財務同仁在新系統仍能查到 2007 年以來的總帳明細。"
-          },
-          "period": {
-            "en": "July 2015 to July 2017",
-            "zh": "2015 年 7 月至 2017 年 7 月"
-          }
-        },
-        {
-          "id": "salesforce",
-          "title": {
-            "en": "Salesforce across sales, marketing, customer service and quality control",
-            "zh": "Salesforce 從商機管理延伸到客服與產線品管"
-          },
-          "body": {
-            "en": "I sponsored the Salesforce program. Sales representatives needed to follow an opportunity through pricing and signature, while managers needed a forecast. Our team connected Sales Cloud to Dynamics NAV in real time through a third-party connector. We integrated configure, price and quote (CPQ) functions with contract generation and electronic signatures in the opportunity workflow.",
-            "zh": "我是這項跨部門計畫的發起人。業務需要從商機一路追到報價、合約和簽署，主管則要掌握接單預測。團隊透過第三方連接器讓 Sales Cloud 與 Dynamics NAV 即時交換資料，再把產品配置、定價、報價（CPQ）、合約產生與電子簽署納入商機流程。"
-          },
-          "links": [],
-          "detail": {
-            "en": "We trained marketing staff to run campaigns using Pardot lead scoring and Engagement Studio. Customer service linked Gmail correspondence to complaint cases in Service Cloud and tracked corrective and preventive actions (CAPA). On the floor, operators recorded quality checks on tablets. A live dashboard gave supervisors and engineers a machine-by-machine view of production. Custom objects and applications let departments track their shared projects in Salesforce.",
-            "zh": "行銷團隊學會自行運用 Pardot 的潛在客戶評分和 Engagement Studio 安排後續聯繫。客服在 Service Cloud 開立客訴案件，由 Gmail 留存往來郵件，並追蹤矯正與預防措施（CAPA）。產線人員在平板填寫品管表單，主管與工程師則從即時看板查看各台機器的運作情形。我們也用自訂物件與應用程式，把跨部門專案的處理進度留在同一套系統裡。"
-          },
-          "period": {
-            "en": "March 2014 to June 2018",
-            "zh": "2014 年 3 月至 2018 年 6 月"
-          }
-        },
-        {
-          "id": "eums",
-          "title": {
-            "en": "EUMS and the two time scales of production reporting",
-            "zh": "EUMS 設備稼動管理與生產分析"
-          },
-          "body": {
-            "en": "Shift supervisors needed to know when a machine stopped. The next production review required a full day of records. I helped develop the Equipment Utilization Management System (EUMS), a manufacturing execution system. Our team fitted more than 100 packaging and filling machines with IDAQ devices, collected their readings in SQL Server and combined barcode scanning, EZServer and a web portal.",
-            "zh": "當班的主管要即時知道哪台機器停了，隔天檢討生產時，又需要一整天的紀錄。我參與開發製造執行系統 EUMS。團隊在 100 多台包裝機和充填機裝設 IDAQ 資料擷取裝置，將生產紀錄集中寫入 SQL Server，搭配條碼掃描器、EZServer 和網頁介面供現場使用。"
-          },
-          "links": [],
-          "detail": {
-            "en": "Crews could monitor machine status and receive alerts. Automatic daily reports on overall equipment effectiveness (OEE) replaced manual reporting and gave supervisors historical runs to compare. The system supported automatic starts and stops, remote firmware updates and roles across plants. Its interfaces allowed integration with planning, ERP and shop floor systems.",
-            "zh": "當班人員可以即時查看機台狀態和警示。系統自動產生設備綜合效率（OEE）日報，取代人工報工，主管也能回查不同時段的運轉表現。EUMS 支援自動啟停、遠端韌體更新和跨廠權限管理，並保留與 ERP、進階規劃與排程（APS）、現場控制系統（SFC）整合的能力。"
-          },
-          "period": {
-            "en": "July 2012 to July 2016",
-            "zh": "2012 年 7 月至 2016 年 7 月"
-          }
-        },
-        {
-          "id": "plant",
-          "title": {
-            "en": "Opening a manufacturing plant",
-            "zh": "新廠從弱電佈線到第一筆出貨"
-          },
-          "body": {
-            "en": "I led IT planning and implementation for a new plant, from low-voltage wiring and testing to the systems employees needed to enter the building, clock in, sign in and ship orders. The team deployed more than 100 workstations, over 100 IP phones and more than 100 cameras, along with 12 physical and four virtual servers. We installed 15+ network switches, set up badge access at 10+ entrances and integrated timekeeping.",
-            "zh": "公司籌建新廠，我帶隊規劃網路與系統架構，負責範圍從弱電佈線和測試，一直到員工能進廠、打卡、登入系統和出貨。團隊部署超過 100 台工作站、上百支 IP 電話和上百台攝影機，建置 12 台實體伺服器與 4 台虛擬伺服器，另設置 15 台以上的網路交換器、10 處以上的刷卡門禁，並整合考勤系統。"
-          },
-          "links": [],
-          "detail": {
-            "en": "For employees across sites, we set up Active Directory accounts, an employee portal and Zendesk support. We tracked fixed assets and provided remote desktop assistance. In shipping, the team automated workflows for UPS, FedEx and USPS.",
-            "zh": "廠區開始運作後，外地同事也需要有人支援。我們透過 Active Directory 管理帳號，讓員工從內部入口網站和 Zendesk 取得協助，並建立固定資產追蹤與遠端支援流程。倉庫出貨則整合 UPS、FedEx 和 USPS，將三家承運商的作業自動化。"
-          },
-          "period": {
-            "en": "July 2012 to July 2015",
-            "zh": "2012 年 7 月至 2015 年 7 月"
-          }
-        },
-        {
-          "id": "warehouse",
-          "title": {
-            "en": "Wireless warehouse transactions by item and bin",
-            "zh": "跨倉區的儲位編碼與無線條碼系統"
-          },
-          "body": {
-            "en": "When one shift receives a shipment, the next shift needs to know exactly where to pick it. I led a wireless warehouse management project covering multiple storage zones. We designed bin codes and rack labels so operators could scan both the item and its location with Zebra and Motorola handhelds. Receipts, picks and transfers updated inventory as the goods moved.",
-            "zh": "倉庫同仁收貨時，知道進了多少貨還不夠。下一班要揀貨，得知道貨在哪一區、哪一格。我主導無線條碼系統導入，和團隊為不同倉區的貨架設計儲位編碼與標籤。作業人員使用 Zebra 和 Motorola 掃描器，核對品項與儲位。收貨、揀貨或移倉時，交易當場更新庫存。"
-          },
-          "links": [],
-          "period": {
-            "en": "February to July 2013",
-            "zh": "2013 年 2 月至 7 月"
-          }
-        },
-        {
-          "id": "collaboration",
-          "title": {
-            "en": "Moving email, calendars and account management to Google",
-            "zh": "企業郵件、帳號與協作服務移轉"
-          },
-          "body": {
-            "en": "Early in my IT career I helped migrate corporate email and collaboration tools to Google Apps. Employees could share calendars and edit documents together. IT could manage account provisioning, email protection and mobile devices centrally. My later work in cybersecurity brought me back to the decision behind provisioning an account. What information does this person need to do the job?",
-            "zh": "在資訊團隊早期，我參與將公司郵件與協作服務移到 Google Apps。員工開始共用行事曆、共同編修文件。資訊團隊也把帳號開通、郵件防護和行動裝置管理集中處理。後來負責企業資安時，我又從另一個角度回頭看這件事。替人開通服務時，該怎麼決定他能接觸哪些資料？"
-          },
-          "links": [],
-          "period": {
-            "en": "October 2011 to March 2012",
-            "zh": "2011 年 10 月至 2012 年 3 月"
-          }
-        }
-      ]
-    },
-    {
-      "id": "operations",
-      "era": {
-        "en": "2015 · 2019–2021",
-        "zh": "2015 年、2019 至 2021 年"
-      },
-      "title": {
-        "en": "Consulting and business operations",
-        "zh": "企業顧問與營運實務"
-      },
-      "role": {
-        "en": "At OHANATMR I advised small businesses on technology. In separate roles in food service and international trade, I made decisions about orders, costs and delivery.",
-        "zh": "我在 OHANATMR 協助中小企業規劃資訊系統。另有餐飲和國際貿易經驗，自己也曾負責接單、成本和交期。"
-      },
-      "items": [
-        {
-          "id": "ohana",
-          "title": {
-            "en": "December 2019 – September 2021 · Co-Founder / Senior Consultant, OHANATMR",
-            "zh": "2019 年 12 月至 2021 年 9 月 · OHANATMR 共同創辦人暨資深顧問"
-          },
-          "body": {
-            "en": "I co-founded OHANATMR in Castro Valley, California, and worked remotely with small and midsize businesses during the pandemic. I advised owners on IT strategy and cybersecurity, helped clients move services to the cloud securely and delivered ERP and CRM implementations. Part of that work was deciding with each client how to change the underlying business process as the new system came into use.",
-            "zh": "我在加州 Castro Valley 共同創辦 OHANATMR。疫情期間，我以遠距方式協助中小企業經營者規劃資訊投資與資安，執行雲端移轉，並在導入 ERP 與 CRM 時和客戶一起重新安排作業流程，讓員工能在新的工作環境中繼續服務客戶。"
-          },
-          "links": []
-        },
-        {
-          "id": "point-of-sale",
-          "title": {
-            "en": "Coordinating orders between the counter and the kitchen",
-            "zh": "餐飲現場的訂單與廚房分工"
-          },
-          "body": {
-            "en": "In 2015, I helped run a restaurant and introduced a cloud point-of-sale system. Every order went through the register, and the kitchen prepared food against a ticket. That gave the counter, kitchen and accounts the same record to work from. When weekend volume exposed a bottleneck in preparation, we changed how we restocked and organized kitchen work to match the pace of orders.",
-            "zh": "2015 年參與餐飲店經營時，我決定導入雲端收銀系統。每筆訂單都要登錄，廚房只按單出菜。這樣一來，外場手上的單、廚房做的菜和最後的帳才對得起來。後來週末訂單集中湧入，瓶頸轉到備料和出餐。我們調整了補貨與廚房分工，讓外場接單和廚房出餐的速度能配合。"
-          },
-          "links": []
-        },
-        {
-          "title": {
-            "en": "Grand Union Inc. · Why close an offer while orders are still coming in?",
-            "zh": "聯大國際 · 訂單還在進來，為什麼要提早收單？"
-          },
-          "body": {
-            "en": "At Diamond Wipes I built reports on delivery performance. At Grand Union I worked with suppliers and sales partners to select Wagyu products and decide what quantities we could commit to. Evaluating an offer meant weighing the expected margin against our obligations under the agreement.",
-            "zh": "在工廠，我替主管設計衡量交期的報表。到了聯大國際，換我跟供應商和銷售夥伴談和牛品項、估算可以承接的數量。評估一筆合作時，除了看毛利，也得知道合約要我們承擔哪些責任。"
-          },
-          "links": [],
-          "id": "orders",
-          "detail": {
-            "en": "For Mother’s Day in 2020 we planned for 100 sets. When orders reached 150, we closed the offer early to protect the delivery schedule. I handed over daily operations in September that year and moved into sales and consulting.",
-            "zh": "2020 年母親節團購，原先規劃 100 份套餐。收到 150 份訂單時，我們決定提前結單，為已經答應的配送留足時間。同年 9 月，我把日常營運交接出去，轉做業務與顧問。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "security",
-      "era": {
-        "en": "August 2021 – Present",
-        "zh": "2021 年 8 月至今"
-      },
-      "title": {
-        "en": "Enterprise IT and cybersecurity",
-        "zh": "企業資訊與跨廠資安"
-      },
-      "role": {
-        "en": "I returned to manufacturing to work on enterprise IT. As Assistant Manager, Cybersecurity, I now coordinate incident reviews across sites and assess how people and applications get access to company data.",
-        "zh": "回到製造業後，我先負責企業資訊系統。現任資安副理，協調跨廠事件調查，也審查使用者與應用程式存取企業資料的權限。"
-      },
-      "items": [
-        {
-          "id": "enterprise-it",
-          "title": {
-            "en": "From a gap assessment to daily security operations",
-            "zh": "從資安差距分析到每天的事件研判"
-          },
-          "body": {
-            "en": "In September 2021 I wrote an assessment of gaps in our security controls. I evaluated security information and event management (SIEM) services. In 2022 I helped prepare the implementation recommendation, and our team began bringing logs from different systems together. I checked whether the events we expected to see were reaching the system.",
-            "zh": "2021 年 9 月，我撰寫資安差距分析，接著評估安全資訊與事件管理（SIEM）服務。2022 年我參與撰寫導入建議，團隊開始集中收集各系統的日誌。我負責核對預期收到的紀錄實際有沒有進來，這決定了分析人員日後能不能還原事件。"
-          },
-          "links": [],
-          "detail": {
-            "en": "By 2023 we were reviewing alerts and daily reports. A sign-in record can establish when someone used an account. To work out what happened next, I compare that record with device activity and coordinate follow-up with local teams. I also worked with the security operations center (SOC) to review monitoring coverage.",
-            "zh": "到了 2023 年，告警檢視和每日報表已經成為例行工作。一筆登入紀錄能說明帳號何時被使用。要還原接下來發生的事，我得把裝置活動放回同一條時間線，和各廠同仁協調後續查核。我也和資安監控中心（SOC）檢討監控範圍。"
-          }
-        },
-        {
-          "id": "intune",
-          "title": {
-            "en": "Who should be enrolled in Microsoft Intune?",
-            "zh": "哪些人和裝置應該納入 Intune 管理？"
-          },
-          "body": {
-            "en": "I helped plan mobile device management in 2021 and organized Microsoft Intune workshops and policy reviews in 2022. After rollout, I compared enrollment records with the people we expected to manage. I worked with colleagues to resolve mismatches, review reports and organize user training.",
-            "zh": "2021 年，我參與行動裝置管理規劃。隔年召集 Microsoft Intune 工作會議，和同事一起檢討管理政策。導入後，我比對應納管名單和實際註冊紀錄，請相關單位逐項釐清差異，並持續檢查報表、安排使用者訓練。"
-          },
-          "links": [],
-          "detail": {
-            "en": "We also introduced Conditional Access and multifactor authentication (MFA). In February 2023 I reported the results of our policy testing. Those checks answered a separate question from enrollment. Under what conditions should a person be able to sign in?",
-            "zh": "我也和團隊推動條件式存取（Conditional Access）與多因素驗證（MFA），在 2023 年 2 月彙報政策測試結果。裝置納管後，還要確認使用者在什麼條件下可以登入。"
-          }
-        },
-        {
-          "id": "awareness",
-          "title": {
-            "en": "What happens after a security course launches?",
-            "zh": "資安課程推出之後，怎麼追蹤？"
-          },
-          "body": {
-            "en": "I helped write employee reporting guidance and launch a new security awareness course in 2024. In 2025 I set out how our team would track training for new hires, schedule quarterly courses and phishing simulations, send reminders and retain the results. A course record shows who finished. A simulation gives us a separate way to examine how people respond.",
-            "zh": "我參與撰寫員工通報指引，2024 年和團隊推出新的資安意識課程。2025 年，我訂出新進人員受訓追蹤方式，交代每季課程與模擬釣魚演練的安排、提醒和結果歸檔。完課紀錄能確認誰上過課，演練則讓我們觀察實際遇到可疑郵件時的反應。"
-          },
-          "links": []
-        },
-        {
-          "id": "sharepoint",
-          "title": {
-            "en": "Office 365 migration and a SharePoint Online field evaluation",
-            "zh": "Office 365 移轉與 SharePoint Online 使用評估"
-          },
-          "body": {
-            "en": "My enterprise IT work included Office 365 migration planning and user support, IBM i application deployments and a separate cloud telephony project in 2023. During the SharePoint Online migration, I worked with departments on site design and access, created sites and set up groups.",
-            "zh": "企業資訊工作涵蓋 Office 365 移轉規劃與使用者支援、IBM i 應用程式部署，以及2023 年另一項雲端電話移轉計畫。推動 SharePoint Online 移轉時，我和部門討論網站架構與使用者權限，建立網站、設定群組。"
-          },
-          "links": [],
-          "detail": {
-            "en": "In 2025 a colleague and I trained a department on SharePoint Online. Once the team had used it for day-to-day work, I wrote an evaluation for management. I identified tasks the platform handled well and others for which we should consider a different tool.",
-            "zh": "2025 年，我和同事為一個部門辦理 SharePoint Online 訓練。等到部門真的用它工作，我才把評估寫成報告，交代哪些工作適合留在這個平台、哪些值得另選工具。"
-          }
-        },
-        {
-          "id": "cross-plant",
-          "title": {
-            "en": "How should plants share Microsoft 365 services?",
-            "zh": "各廠怎麼共用 Microsoft 365？"
-          },
-          "body": {
-            "en": "People in different plants need to work on the same documents, even when different teams administer their accounts. In 2026 I gathered questions from the sites and convened reviews of cross-tenant collaboration options. I compared what each choice meant for identity synchronization, local administration and ongoing support so executives could weigh the trade-offs.",
-            "zh": "各廠的帳號可能由不同團隊管理，同事卻需要一起編修同一份文件。2026 年，我彙整各單位的回覆和問題，召集跨租戶協作方案討論，逐一比較各種做法對身分同步、各廠管理權責與後續支援的影響，供經營團隊決策。"
-          },
-          "links": []
-        },
-        {
-          "id": "teams",
-          "title": {
-            "en": "Microsoft Teams migration · Revising the course after the pilot",
-            "zh": "Microsoft Teams 移轉 · 用試辦結果修訂教材"
-          },
-          "body": {
-            "en": "I helped coordinate contact data checks, internal testing and a pilot for the Teams rollout. I prepared the training materials and recorded a demonstration. After the pilot, I compared the recording with the written steps and revised the materials using feedback from participants. I organized sessions for managers and staff as the rollout reached each department.",
-            "zh": "我協調聯絡資料核對、資訊部門內部測試與 Teams 試辦，製作教材並錄下操作示範。試辦後，我對照錄影逐步檢查講義，依參與者的回饋修訂內容，再配合各部門推廣時程，安排主管與一般使用者的訓練。"
-          },
-          "links": []
-        },
-        {
-          "id": "identity",
-          "title": {
-            "en": "What can an application do on someone’s behalf?",
-            "zh": "應用程式能代表使用者做什麼？"
-          },
-          "body": {
-            "en": "When reviewing a Microsoft Entra ID permission request, I start with the user’s task. I compare it with everything the application would be able to read or change and identify who can approve that scope. I use the same approach when I design my own AI tools. People need to see which information an assistant can receive before they authorize it.",
-            "zh": "審查 Microsoft Entra ID 的授權申請時，我先釐清使用者想完成的工作，逐項核對應用程式能讀取、修改的資料，再確認誰可以核准這個範圍。自己開發 AI 工具時，我也把這個判斷留給使用者。按下同意之前，他得看得出助理將收到哪些資料。"
-          },
-          "links": []
-        }
-      ]
-    },
-    {
-      "id": "software",
-      "era": {
-        "en": "2026",
-        "zh": "2026"
-      },
-      "title": {
-        "en": "Independent software and open source",
-        "zh": "獨立開發與開源協作"
-      },
-      "role": {
-        "en": "These are my independent projects and open-source contributions. Three design problems recur in them. Who can authorize an action? How do we know it worked? What can a second reviewer check?",
-        "zh": "這些是我在工作之外開發與協作的專案。我反覆研究三個問題。誰可以授權？怎麼確認執行結果？另一位審查者能從哪些紀錄複核？"
-      },
-      "items": [
-        {
-          "title": {
-            "en": "Control AI Chat · Who can send what?",
-            "zh": "Control AI Chat · 哪些資料能交給模型？"
-          },
-          "body": {
-            "en": "I designed a self-hosted chat service where groups have different model permissions and budgets. For browser chats, the service checks a prompt and reserves the estimated cost before contacting a provider. It checks the reply again before display. A reviewer can trace the policy decision and the charge, even when the user closes the browser mid-answer.",
-            "zh": "我把群組可用的模型和費用上限納入自架對話服務。使用者在瀏覽器提問時，系統先依規則檢查內容、預留費用，再把獲准的文字送給模型供應商。回答顯示前還會再檢查一次。即使使用者中途關閉瀏覽器，審查人員仍可查核處理紀錄與費用。"
-          },
-          "links": [
-            "Control-AI-Chat"
-          ],
-          "id": "governance",
-          "detail": {
-            "en": "I recorded the estimate separately from the provider’s actual usage. When a department questions a charge, a reviewer can look up the policy applied to that request and reconcile the difference between the reserved and final amounts.",
-            "zh": "設計這個流程時，我把送出前預留的金額和供應商回報的實際用量分開記錄。審查人員遇到費用爭議，可以回查當時套用的規則，核對為什麼最後的費用超過預留額度。"
-          }
-        },
-        {
-          "title": {
-            "en": "AI-Intune · What actually changed?",
-            "zh": "AI-Intune · 部署結束後，電腦真的更新了嗎？"
-          },
-          "body": {
-            "en": "I built a Go service for managing computers that run AI coding tools. An installer can finish successfully while a computer still uses the previous configuration. Storing the assigned version and the device report separately lets an operator distinguish a machine that has yet to report from one that reported different settings.",
-            "zh": "我用 Go 開發管理服務，管理執行 AI 程式開發工具的電腦。安裝程式順利結束，機器卻可能還在用舊設定。所以我分開記錄管理端指派的版本和裝置實際回報的設定，讓操作人員看出哪一台尚未回報、哪一台已經回報卻不符合要求。"
-          },
-          "links": [
-            "AI-Intune"
-          ],
-          "id": "verification",
-          "detail": {
-            "en": "After the first group of machines receives an update, the operator can pause the rollout and compare installation records with an independent check from another host. I deploy primarily on Linux. Automated tests cover enrollment and selected package operations on Windows and macOS. Long-term use on physical machines remains to be evaluated on those platforms.",
-            "zh": "部署第一批軟體後，管理員可以暫停後續作業，比對安裝紀錄和另一台主機獨立驗證的結果。實際部署以 Linux 為主。macOS 和 Windows 的自動化測試涵蓋裝置註冊及部分套件操作，仍需累積實機長期運轉的資料。"
-          }
-        },
-        {
-          "title": {
-            "en": "Training System · Can someone apply the rule?",
-            "zh": "Training System · 換一張工單，還能做出正確判斷嗎？"
-          },
-          "body": {
-            "en": "I designed a simulated handoff around an order for 120 units and a cart holding 108. Learners check the batch records and decide what the next shift can release. The exam presents a different order with holds and rework. The system records SCORM 2004 course completion separately from the exam score so supervisors can distinguish participation from performance.",
-            "zh": "我設計了一個模擬交班案例。工單寫著 120 件，推車上只有 108 件。學員得查批號、判斷哪些貨能放行。考試時改用另一張工單，加上暫停放行與重工的情況。系統分開記錄 SCORM 2004 課程完成狀態和考試成績，讓主管看得出學員有沒有把規則用在新情境中。"
-          },
-          "links": [
-            "Training-System"
-          ],
-          "id": "training",
-          "detail": {
-            "en": "I wanted to test whether learners could apply a rule to a new situation. Keeping the rule and changing the order gives an instructor a way to distinguish recall of the demonstration from judgment on a new case.",
-            "zh": "我想測的是學員能不能把判斷原則用到新的情境。保留放行規則，換掉工單和批次條件，講師才能進一步分辨學員是記得示範的答案，還是會自己判斷。"
-          }
-        },
-        {
-          "id": "review",
-          "title": {
-            "en": "Multi-AI Chat Desktop · Following a disagreement through revisions",
-            "zh": "Multi-AI Chat Desktop · 一次異議怎麼改變最後的建議？"
-          },
-          "body": {
-            "en": "I assigned drafting and review to different model services and saved each exchange and draft locally. Readers can move back from the final recommendation to the original proposal and see which objection changed the text. This preserves the reasoning behind an edit. A reader still needs the underlying sources to assess its accuracy.",
-            "zh": "我把起草與審查交給不同的模型服務，將每輪對話和版本快照保存在本機。讀者看完定稿，可以回到初稿，逐輪查出哪一項反對意見改變了最後的建議。這種比較讓人看得見修訂過程，判斷內容是否正確仍需要查原始資料。"
-          },
-          "links": [
-            "multi-ai-chat-desktop"
-          ]
-        },
-        {
-          "title": {
-            "en": "FreeTWAI · Contributing to a shared platform",
-            "zh": "自由工坊 · 共同維護社群平台"
-          },
-          "body": {
-            "en": "I contribute to Freedom Platform, review and merge changes, and help publish releases. One of my changes made preview permissions explicit so a member trying an agent connection could see which actions still needed authorization.",
-            "zh": "我參與 Freedom Platform 的開發、審查、合併與版本發布。其中一項修改是標清楚代理程式連線的預覽範圍，讓會員知道哪些動作仍需要取得授權。"
-          },
-          "links": [
-            "freedom-platform"
-          ],
-          "id": "community",
-          "detail": {
-            "en": "I also changed how a member’s profile displays a group removed from the public directory. The profile keeps the group’s name and drops the obsolete link. Both changes preserve the platform’s existing permission checks.",
-            "zh": "另一個例子是已從公開目錄下架的公會。我保留會員頁上原本的公會名稱，移除已失效的連結。這兩項修改都沿用既有的權限檢查，避免讓介面上的名稱或職稱看起來像是一項授權。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "education",
-      "era": {
-        "en": "",
-        "zh": ""
-      },
-      "title": {
-        "en": "Early work, academic projects and community leadership",
-        "zh": "早期工作、學術專題與社群領導"
-      },
-      "role": {
-        "en": "National Central University, Taiwan · Florida Institute of Technology",
-        "zh": "國立中央大學資訊工程學系 · 佛羅里達理工學院電腦資訊系統碩士"
-      },
-      "items": [
-        {
-          "id": "tocarina",
-          "title": {
-            "en": "2003–2004 · E-commerce developer at Tocarina Instrument Sales",
-            "zh": "2003–2004 · Tocarina Instrument Sales 電商開發"
-          },
-          "body": {
-            "en": "I built and ran an online instrument store. I set up the domain, designed the site, photographed products, coordinated copy, arranged online payments and sent promotional newsletters. Those early experiences on the customer side of an order came back into play when I later managed brand websites and integrated e-commerce orders with manufacturing systems.",
-            "zh": "我獨立建置並經營樂器銷售網站，從申請網域、設計網站架構、拍攝商品照片，到整理內容、設定訂單付款方式和寄送促銷電子報，完整做過一次網路商店的營運。多年後在製造業接手品牌網站和電商訂單整合，這些經驗讓我能從買家一路看到倉庫出貨。"
-          },
-          "links": []
-        },
-        {
-          "id": "green-garden",
-          "title": {
-            "en": "2004–2007 · IT Support Technician at Green Garden Technology",
-            "zh": "2004–2007 · Green Garden Technology 資訊維修與採購"
-          },
-          "body": {
-            "en": "While studying at National Central University, I worked about 20 hours a week at a computer shop near campus. I assessed trade-ins and sourced equipment from more than 20 recycling partners. I repaired components, rebuilt systems and installed computers for households and businesses.",
-            "zh": "讀中央資工時，我每週在學校附近的電腦店工作約 20 小時。除了檢修面板、主機板和硬碟，重建作業系統，還要評估客戶折抵的舊設備，向 20 多家合作回收中心估價採購零組件，並到住家和企業客戶現場安裝。"
-          },
-          "links": []
-        },
-        {
-          "title": {
-            "en": "A live service with volunteer developers",
-            "zh": "從《失落的國度》學會維護一個長期運作的系統"
-          },
-          "body": {
-            "en": "While studying computer science and information engineering at National Central University in Taiwan, I wrote LPC code for Doom of the Lost Kingdom, a multiplayer text game. I designed a Lunar New Year event that drew 100 to 200 simultaneous players and at one point led seven to eight volunteer developers. When the FreeBSD server failed, we rebuilt the service on Ubuntu. I went on to administer the server. A change to a shared function could affect everyone online, so we reviewed changes with peers before release.",
-            "zh": "在國立中央大學資訊工程學系念書時，我用 LPC 為多人文字遊戲《失落的國度》寫程式，設計過一、兩百人同時參加的春節活動，也曾帶七、八位志工一起開發。原來的 FreeBSD 主機故障後，我和夥伴把服務搬到 Ubuntu，後來由我直接管伺服器。共用函式一改，線上的玩家都可能受影響。我們把修改公告在討論板上，請同儕和導師審查。"
-          },
-          "links": [],
-          "id": "campus"
-        },
-        {
-          "id": "outreach",
-          "title": {
-            "en": "Leading a university volunteer organization",
-            "zh": "中央大學基層文化服務社"
-          },
-          "body": {
-            "en": "As the 19th president of National Central University’s Community Cultural Outreach Organization, I coordinated volunteers who planned educational activities for children in rural and suburban communities. The group had more than 200 active members and organized over ten camps each year during winter and summer breaks. I later served as an officer in a Taiwanese student organization in Florida.",
-            "zh": "我擔任基層文化服務社第 19 屆社長。當時社團有 200 多位活躍成員，每年寒暑假合計籌辦十多場營隊。我負責協調學生志工，為偏鄉與近郊的孩子規劃學習活動。後來到美國讀研究所，我也擔任過台灣學生組織幹部。"
-          },
-          "links": []
-        },
-        {
-          "title": {
-            "en": "A browser assistant and the limits of retrieval",
-            "zh": "瀏覽器助理與人工接手的時機"
-          },
-          "body": {
-            "en": "For my M.S. in Computer Information Systems at Florida Institute of Technology (2009 to 2010), I built a browser toolbar that handled queries across YouTube, ESPN, and Google. I proposed routing unanswered requests to a person. Today I approach a related question from the reader’s side. In the AI-Sister desktop preview, readers can open the record behind an individual sentence and decide whether the evidence supports the answer.",
-            "zh": "在佛羅里達理工學院攻讀電腦資訊系統碩士期間（2009 至 2010 年），我在畢業專題中實作了一個能查詢 YouTube、ESPN 和 Google 的瀏覽器工具列。對於程式答不出來的問題，我另外提出轉交人員處理的構想。現在開發 AI-Sister 桌面預覽版時，我把重點放在讀者如何查證答案。讀者可以逐句打開引用的原始紀錄，核對上下文是否支持該句的說法。"
-          },
-          "links": [
-            "AI-Sister"
-          ],
-          "id": "research",
-          "detail": {
-            "en": "The evaluation question has changed for me. With the toolbar, I wanted to know whether the search found a result. With AI-Sister, I also ask whether a passage supports a specific claim and whether the reader agreed to share it. The desktop application recognizes and searches screen text locally. With consent, the selected assistant can receive matching excerpts and references.",
-            "zh": "早期的原型要看查詢有沒有找到資料。現在還要看來源是否支持特定說法，以及使用者同意讓哪些片段交給助理。AI-Sister 在本機辨識和檢索畫面文字，取得同意後，指定助理可以接收查到的段落與出處。"
-          }
-        }
-      ]
-    }
-  ],
-  "reading": [
-    {
-      "href": "https://www.ted-h.com/zh_TW/blog/my-thoughts-1/2026-im-coming-back-to-code-19",
-      "label": {
-        "en": "My return to programming, from a MUD to AI agents (Chinese)",
-        "zh": "2026，我要回來寫程式了"
-      }
-    },
-    {
-      "href": "https://www.ted-h.com/blog/my-thoughts-1/does-your-company-have-a-management-policy-for-ai-yet-121",
-      "label": {
-        "en": "Does Your Company Have a Management Policy for AI Yet?",
-        "zh": "你的公司有 AI 管理政策嗎？（英文）"
-      }
-    }
+  "alt": {
+   "en": "Diagram: an LPMud game server leads to long-running agents. Running company systems leads to agents on an ERP, Control AI Chat, AI-Intune and ai-security-scanner.",
+   "zh": "圖：LPMud 遊戲伺服器連到長時間跑的 Agent。維運公司的系統連到在 ERP 上營運 Agent、Control AI Chat、AI-Intune 和 ai-security-scanner。"
+  },
+  "points": [
+   {
+    "en": "In college I was a wizard on an LPMud and later ran its server. That world keeps running on a heartbeat and checks permissions at runtime, and a long-running agent needs the same two things.",
+    "zh": "大學時我在 LPMud 當巫師，後來管主機。那個世界靠 heart_beat 一直跑，權限在 runtime 驗證，長時間跑的 Agent 要顧的也是這兩件事。"
+   },
+   {
+    "en": "A factory's records live in one ERP. I put the agents on an ERP as well, as employees with work orders.",
+    "zh": "工廠的紀錄只認 ERP 這一套。Agent 我也放上 ERP 管，Agent 是員工，任務是工單。"
+   },
+   {
+    "en": "A company controls who can get into which system. Control AI Chat controls who can use which model, and how much they can spend.",
+    "zh": "公司裡誰能進哪個系統要管，Control AI Chat 管的是誰能用哪個模型、能花多少。"
+   },
+   {
+    "en": "Company PCs are managed with Intune. For the machines that run AI coding agents I wrote AI-Intune.",
+    "zh": "公司的電腦用 Intune 管，跑 AI 開發助理的機器我寫了 AI-Intune 來管。"
+   },
+   {
+    "en": "Security operations means reading the output of several tools every day. ai-security-scanner puts the results of 25 scanners into one report.",
+    "zh": "資安維運每天要看好幾套工具的結果，ai-security-scanner 把 25 種掃描工具的結果收成一份報告。"
+   },
+   {
+    "en": "Endpoint response went from alert-only to active, and the web application firewall from detection to prevention. Agent rules get the same treatment: what must be controlled is enforced by a hook.",
+    "zh": "端點偵測與回應從只發警示改成主動處置，網頁應用程式防火牆從偵測改成阻擋。Agent 的規則也一樣，必須控制的用 hook 做成 enforced。"
+   },
+   {
+    "en": "After the 2018 ransomware attack, ERP came back from off-site copies in about 48 hours. Agent tasks end with a handoff record, memory is kept locally in SQLite and Git, and event logs can be replayed.",
+    "zh": "2018 年遭勒索軟體攻擊，靠異地備份在大約 48 小時內把 ERP 還原。Agent 每個任務結束都寫交接紀錄，記憶放在本機的 SQLite 和 Git，事件紀錄可以重播。"
+   },
+   {
+    "en": "My 2010 capstone included a design for handing a question to a person when the program could not answer. Agents keep a human approval step: the work runs on its own, and a person reads the record before deciding what comes next.",
+    "zh": "2010 年的碩士專題，我設計了程式答不出來時把問題轉給真人的機制。Agent 也留著人工核准這一關，工作可以自己跑，下一步怎麼走要人看過紀錄再決定。"
+   }
   ]
+ },
+ "experience": {
+  "heading": {
+   "en": "Experience",
+   "zh": "經歷"
+  },
+  "entries": [
+   {
+    "id": "independent",
+    "glance": {
+     "en": "AI tools and agent governance",
+     "zh": "AI 工具與 Agent 治理"
+    },
+    "years": {
+     "en": "Since 2026",
+     "zh": "2026 起"
+    },
+    "org": {
+     "en": "TED-H.com (personal projects)",
+     "zh": "TED-H.com（個人專案）"
+    },
+    "period": {
+     "en": "Feb 2026 to Present",
+     "zh": "2026 年 2 月至今"
+    },
+    "location": {
+     "en": "Remote",
+     "zh": "遠端"
+    },
+    "roles": [
+     {
+      "id": "r-independent",
+      "title": {
+       "en": "Independent Developer, AI Tools and Agent Governance",
+       "zh": "獨立開發者（AI 工具與 Agent 治理）"
+      },
+      "period": {
+       "en": "Feb 2026 to Present",
+       "zh": "2026 年 2 月至今"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Personal projects, done after hours and unrelated to my job. In February 2026, after years of managing systems, I went back to writing code, with AI coding agents this time, and I publish it as open source. These projects take the controls a company puts on its systems and put them on AI."
+        },
+        {
+         "ul": [
+          "Multi-AI Chat Desktop: puts four signed-in AI services (ChatGPT, Claude, Gemini, Grok) in one desktop workspace, with no API keys. By December 2026 it had 170+ GitHub stars, 38 forks and 28 merged pull requests from outside contributors.",
+          "Control AI Chat: self-hosted AI chat. Groups decide who can use which model, every prompt and reply is checked, budget is reserved before each request, and the audit log is hash-chained.",
+          "AI-Intune: a self-hosted control plane for the machines that run AI coding agents. After a machine reports success, a separate program still has to check it before the change counts as done.",
+          "ai-security-scanner: runs 25 open-source scanners in version-pinned containers. What was checked and what was found are recorded separately, so an empty report can't pass for a complete one.",
+          "AI-Sister: a desktop assistant that keeps on-screen text on the local machine. It throws out any answer that cites a source it didn't retrieve.",
+          "Freedom Platform: the platform behind the FreeTWAI community. I'm its primary author and maintainer, alongside about ten other contributors.",
+          "Running agents on an ERP: on Odoo, agents are managed as employees, 52 skills are executable SOPs and tasks are work orders. Four agents ran 70 business processes, 336 steps in all. With honest scoring the first round passed 51%. Once the steps marked as simulated had to be verified for real, 316 of 336 passed.",
+          "Agent governance: I rewrote my own agent toolkit. Gates that must hold are enforced by hooks and code, an exception needs a written waiver, and three models review each other's specs and code.",
+          "I write about agent governance and AI security at ted-h.com."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "下班後自己做的專案，和公司的工作無關。管了這麼多年系統之後，2026 年 2 月我回頭寫程式，和 AI 開發助理一起寫，成果開源。這些專案做的是把公司裡管系統的那一套拿來管 AI。"
+        },
+        {
+         "ul": [
+          "Multi-AI Chat Desktop：把四個已登入的 AI 服務（ChatGPT、Claude、Gemini、Grok）放在同一個桌面工作空間，不用 API 金鑰。到 2026 年 12 月，GitHub 上有 170 多顆星、38 個 fork，合併了 28 個外部貢獻者的 pull request。",
+          "Control AI Chat：自架的 AI 聊天系統，依群組管理誰能用哪個模型，每一則提問和回覆都要檢查，送出請求前先保留預算，稽核紀錄用雜湊鏈串起來。",
+          "AI-Intune：自架的控制平台，管的是跑 AI 開發助理的機器。機器回報成功之後，還要另一個程式查過，這次變更才算完成。",
+          "ai-security-scanner：在固定版本的容器裡跑 25 種開源掃描工具，檢查了哪些和查到什麼分開記錄，免得把一份空白的報告當成全部查過。",
+          "AI-Sister：桌面助理，螢幕上的文字記在本機。回答引用的出處只要不在這次查到的資料裡，整個回答作廢。",
+          "Freedom Platform：自由工坊（FreeTWAI）社群的平台，我是主要作者，也負責維護，還有十位左右的貢獻者。",
+          "用 ERP 管 Agent：在 Odoo 上把 Agent 當員工管，52 個 skill 是可以執行的 SOP，任務是工單，四個 Agent 跑 70 個業務流程、336 個步驟。第一輪誠實評分是 51%，原本標成模擬的步驟改成真的去驗證，336 步過了 316 步。",
+          "Agent 治理：自己的 Agent 工具組重寫了一次，該擋的關卡用 hook 和程式擋，要破例得寫下豁免的理由，spec 和 code 由三個模型互相 review。",
+          "在 ted-h.com 寫 Agent 治理和 AI 資安的文章。"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "security",
+    "glance": {
+     "en": "Security, identity, Microsoft 365",
+     "zh": "資安、身分、Microsoft 365"
+    },
+    "years": {
+     "en": "Since 2021",
+     "zh": "2021 起"
+    },
+    "org": {
+     "en": "A petrochemical manufacturer",
+     "zh": "一家石化製造商"
+    },
+    "period": {
+     "en": "Aug 2021 to Present",
+     "zh": "2021 年 8 月至今"
+    },
+    "location": {
+     "en": "Headquarters, New Jersey",
+     "zh": "紐澤西州總部"
+    },
+    "roles": [
+     {
+      "id": "r-security-2",
+      "title": {
+       "en": "Assistant Manager, Cybersecurity",
+       "zh": "資安副理"
+      },
+      "period": {
+       "en": "Aug 2024 to Present",
+       "zh": "2024 年 8 月至今"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "The company is a petrochemical manufacturer headquartered in New Jersey, with production sites in other states. I run the day-to-day cybersecurity program at headquarters (security operations, identity and access, awareness, policy), and I secure and roll out Microsoft 365, with the infrastructure team and counterparts at other sites."
+        },
+        {
+         "ul": [
+          "Led the 2024 review of the SIEM and SOC service and wrote the recommendation management approved that December. In Q1 2025 moved endpoint agents and log sources to a managed detection and response (MDR) service and wrote the decommission plan for the old SIEM.",
+          "Send a daily security report (since May 2025) and run the weekly vulnerability review.",
+          "Compared three red-team providers, chose one, scoped an assumed-breach test and followed up on its findings. Switched the web application firewall from detection to prevention.",
+          "Wrote the guidance for Privileged Identity Management (PIM) with just-in-time elevation; review application consent requests in Microsoft Entra ID.",
+          "Brought in a new security awareness platform in 2025 and set the tracking rules for new-hire training, quarterly courses with simulated phishing, reminders and archived results. Co-developed a custom data-protection course.",
+          "Drafted the Cybersecurity and Incident Response Plan with an outside consultant and reviewers from other sites; now updating the security guideline against NIST and ISO references.",
+          "Headquarters lead for the cross-site Microsoft Teams program: reconciled contact data, ran IT testing and pilots, made the training material and demos, and trained users in phases.",
+          "Led the options analysis for cross-site Microsoft 365 collaboration. It compares what each option means for identity synchronization, administrative ownership and support.",
+          "Interviewed 20+ candidates, hired a cybersecurity administrator and a network administrator, and coach the cybersecurity hire through goal projects."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "公司是石化製造商，總部在紐澤西州，工廠在其他州。我在總部負責資安的日常運作，資安維運、身分與存取、意識訓練、政策都在裡面，Microsoft 365 的安全和導入也是我的工作，平常和基礎架構團隊、其他廠區的同仁配合。"
+        },
+        {
+         "ul": [
+          "2024 年主辦 SIEM 和 SOC 服務的重新評估並寫了建議案，同年 12 月管理階層核准。2025 年第一季把端點代理程式和日誌來源移轉到代管偵測與回應（MDR）服務，也寫了舊 SIEM 的除役計畫。",
+          "2025 年 5 月起每天發資安報告，每週主持弱點檢討。",
+          "比較三家紅隊廠商後選了一家，訂出「假設已遭入侵」的測試範圍，測完後追蹤各項發現有沒有改善。網頁應用程式防火牆由偵測模式改成阻擋模式。",
+          "寫了特權身分管理（PIM）和即時授權的作業指引，也負責審查 Microsoft Entra ID 的應用程式授權申請。",
+          "2025 年導入新的資安意識平台，訂了追蹤規則，涵蓋新進人員訓練、每季的課程和釣魚演練、催辦提醒、結果存檔。還和同事合作開發了一門自訂的資料保護課程。",
+          "和外部顧問、其他廠區的審閱者合作起草《資安與事件應變計畫》，現在正對照 NIST 和 ISO 的參考文件更新資安準則。",
+          "跨廠區 Microsoft Teams 專案的總部負責人，從核對通訊錄資料、IT 部門內測、試行，到做教材、錄示範影片、分階段訓練使用者。",
+          "主辦跨廠區 Microsoft 365 協作的方案分析，比較各方案對身分同步、管理權責和支援有什麼影響。",
+          "面試 20 多位應徵者，找到一位資安管理員和一位網路管理員，現在用目標專案帶新進的資安管理員。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "r-security-1",
+      "title": {
+       "en": "Senior System Administrator II",
+       "zh": "資深系統管理師 II"
+      },
+      "period": {
+       "en": "Aug 2021 to Aug 2024",
+       "zh": "2021 年 8 月至 2024 年 8 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Joined the headquarters infrastructure team to run file services, backup, disaster-recovery replication, Azure and AWS workloads, SharePoint and mobile device management. In my first months I wrote a cybersecurity gap analysis, the 2022 security work was planned from it, and security became most of my job. Most of the controls below were introduced in these years, with the infrastructure team and outside providers."
+        },
+        {
+         "ul": [
+          "Wrote the response to the federal \"Shields Up\" advisory (2022), with target dates for MFA, device management, SIEM, disk encryption and Conditional Access.",
+          "Evaluated SIEM options and co-wrote the implementation recommendation, then worked with the managed security provider to bring log sources into monitoring, checked that each one sent the logs it should, and set up the daily review of alerts and incidents.",
+          "Planned the Microsoft Intune and Windows Autopilot (hybrid join) rollout. Convened weekly working sessions and policy reviews in 2022, and in 2023 reconciled users against managed devices and enrollment scope.",
+          "Designed and tested Conditional Access and MFA policies with colleagues, and reported testing complete in February 2023.",
+          "Coordinated the endpoint detection and response (EDR) rollout in 2022 and its switch from alert-only to active response in January 2023.",
+          "Evaluated Office 365 in 2021, planned the 2022 mailbox migration with the team, and supported users through first sign-in. Recommended SharePoint Online in 2023 and started the migration in 2024, from site design and permissions to demos, workshops and pilots.",
+          "Started the security awareness program: simulated phishing, employee reporting guidance and the first course plan.",
+          "Drafted the first Cyber Security SOP and Incident Response Plan (2022) and the Wi-Fi security policy (2023).",
+          "Took over the phone-system replacement in December 2022, closed the contract within days, and led the 2023 migration from the on-premises PBX to cloud telephony."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "進總部的基礎架構團隊，管檔案服務、備份、災難復原複寫、Azure 和 AWS 上的工作負載、SharePoint、行動裝置管理。到職頭幾個月我寫了一份資安差距分析，2022 年的資安工作就照這份分析排，我手上的事也慢慢變成以資安為主。下面這些控制措施多半以前沒有，這三年我和基礎架構團隊、外部廠商一起做起來。"
+        },
+        {
+         "ul": [
+          "執筆公司對美國聯邦「Shields Up」資安通告（2022）的回應，訂出多因素驗證、裝置管理、SIEM、磁碟加密、條件式存取各自的目標日期。",
+          "評估 SIEM 方案，共同撰寫導入建議，再和代管資安服務廠商把日誌來源一個一個接進監控，每個來源該送的日誌有沒有送到我都逐一確認過，也排定每天檢視警示和事件。",
+          "規劃 Microsoft Intune 和 Windows Autopilot（混合加入）的導入。2022 年每週召集工作會議、審政策，2023 年核對使用者、受管裝置和註冊範圍。",
+          "和同事共同設計並測試條件式存取與多因素驗證的政策，2023 年 2 月回報測試完成。",
+          "協調端點偵測與回應（EDR）在 2022 年導入，2023 年 1 月由「僅警示」改成「主動回應」。",
+          "2021 年評估 Office 365，和團隊規劃 2022 年的信箱移轉，移轉時協助使用者完成第一次登入。2023 年提出 SharePoint Online 的移轉建議，2024 年動手移轉，從網站設計、權限做到示範、工作坊和試行。",
+          "開始做資安意識訓練，先有釣魚演練、員工通報指引和第一版課程規劃。",
+          "起草第一版資安作業程序和事件應變計畫（2022），隔年寫了無線網路安全政策。",
+          "2022 年 12 月接手電話系統汰換案，幾天內簽完約，2023 年主導機房交換機移轉到雲端電話。"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "ventures",
+    "glance": {
+     "en": "Own ventures",
+     "zh": "自己的事業"
+    },
+    "years": {
+     "en": "2019 to 2021",
+     "zh": "2019 至 2021"
+    },
+    "org": {
+     "en": "OHANATMR",
+     "zh": "OHANATMR"
+    },
+    "period": {
+     "en": "Dec 2019 to Aug 2021",
+     "zh": "2019 年 12 月至 2021 年 8 月"
+    },
+    "location": {
+     "en": "California",
+     "zh": "加州"
+    },
+    "roles": [
+     {
+      "id": "r-ventures",
+      "title": {
+       "en": "Founder",
+       "zh": "創辦人"
+      },
+      "period": {
+       "en": "Dec 2019 to Aug 2021",
+       "zh": "2019 年 12 月至 2021 年 8 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "OHANATMR is my own company. Between two corporate roles I used it to start and operate small businesses in food import and online retail."
+        },
+        {
+         "ul": [
+          "Joined the founding team of a wagyu beef importer at the end of 2019 and raised several hundred thousand U.S. dollars in early funding with the team.",
+          "Opened its direct-to-consumer shop in March 2020. Sixty days after launch the company took new investment at a valuation of US$800,000.",
+          "Ran day-to-day operations through the first months of the pandemic, until shareholders resumed management in September 2020.",
+          "Ran a pandemic group-buy channel with a partner. Sales grew sixfold in a little over two months."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "OHANATMR 是我自己的公司。在兩份企業工作中間的這段時間，我用它做食品進口和網路零售的小生意。"
+        },
+        {
+         "ul": [
+          "2019 年底加入一家和牛進口商的創始團隊，和團隊募到數十萬美元的早期資金。",
+          "2020 年 3 月開了直接賣給消費者的和牛店，開業 60 天後公司以 80 萬美元的估值增資。",
+          "疫情剛開始那幾個月我負責公司的日常營運，2020 年 9 月交回股東經營。",
+          "疫情期間和合夥人經營團購通路，兩個多月業績變成原來的六倍。"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "manufacturing",
+    "glance": {
+     "en": "ERP, MES, CRM and BI",
+     "zh": "ERP、MES、CRM 與 BI"
+    },
+    "years": {
+     "en": "2010 to 2019",
+     "zh": "2010 至 2019"
+    },
+    "org": {
+     "en": "A wet-wipes manufacturer",
+     "zh": "一家濕紙巾製造商"
+    },
+    "period": {
+     "en": "Jul 2010 to Sep 2019",
+     "zh": "2010 年 7 月至 2019 年 9 月"
+    },
+    "location": {
+     "en": "California",
+     "zh": "加州"
+    },
+    "roles": [
+     {
+      "id": "r-manufacturing-director",
+      "title": {
+       "en": "Director, IT & Organization Development",
+       "zh": "資訊暨組織發展主管"
+      },
+      "period": {
+       "en": "Dec 2017 to Sep 2019",
+       "zh": "2017 年 12 月至 2019 年 9 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "The company manufactures wet wipes for contract customers and its own brands, and operates plants in California and Ohio. As director I set the order of investment across ERP, CRM, BI and e-commerce and advised the owners and the executive team on technology investment and organization design. I also took on organization development: the company KPI system, the marketing team, and three brand websites with their online sales channels."
+        },
+        {
+         "ul": [
+          "Set up the company KPI system. Each department brought its indicators to the monthly board meeting, about 100 in all, narrowed down from 500+ candidates.",
+          "Led the Domo business intelligence program (2013 to 2019). Its dashboards drew on Dynamics NAV, Salesforce and plant databases. The executives used them in monthly, quarterly and annual reviews, and they were used again in due diligence when the owners prepared the company for sale.",
+          "Directed the response to a May 2018 ransomware attack that encrypted seven on-premises servers and both local backup sets. Within three hours every account had a forced password change, remote access was closed, and order entry, production, quality and shipping had manual procedures assigned. ERP was restored from off-site backups in about 48 hours. No ransom was paid.",
+          "Extended machine monitoring to downtime and OEE reporting for 100+ machines."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "公司做濕紙巾，替客戶代工，也有自有品牌，工廠在加州和俄亥俄州。當主管的這段時間，我排定 ERP、CRM、BI、電子商務的投資先後，向業主和經營團隊提建議，組織怎麼設計也在建議的範圍裡。這時候我也接下組織發展的工作，有公司的 KPI 制度、行銷團隊、三個品牌網站和線上銷售通路。"
+        },
+        {
+         "ul": [
+          "建立公司的 KPI 制度，500 多項候選指標收斂成大約 100 項，各部門每個月在董事會議上檢討。",
+          "主導 Domo 商業智慧專案（2013 至 2019 年）。儀表板的資料從 Dynamics NAV、Salesforce 和廠內資料庫來，每月、每季、年度的經營檢討都看它，業主準備出售公司時的盡職調查也用它。",
+          "2018 年 5 月公司遭勒索軟體攻擊，七台本地伺服器和兩份本地備份全被加密，我指揮應變。三小時內所有帳號強制改密碼，遠端存取全關，接單、生產、品管、出貨都指派了人工替代作業。大約 48 小時後 ERP 從異地備份還原，公司沒有付贖金。",
+          "機台監控擴大到 100 多台機器，能出停機和 OEE 報表。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "r-manufacturing-manager",
+      "title": {
+       "en": "Manager, IT/IS",
+       "zh": "資訊經理"
+      },
+      "period": {
+       "en": "Jul 2015 to Dec 2017",
+       "zh": "2015 年 7 月至 2017 年 12 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Managed the company's information systems and the IT/IS team across three plants. In these years the company re-implemented its ERP, extended Salesforce from sales into service, marketing and quality, and moved management reporting onto one BI platform."
+        },
+        {
+         "ul": [
+          "Set the technology strategy and systems architecture for the Microsoft Dynamics NAV re-implementation (2015 to 2017), with a project manager who was an industrial engineer. It covered General Ledger, Purchasing, Sales & Receivables, Production, Inventory and Warehouse Management, plus e-commerce integration with Magento and Amazon.",
+          "Introduced full lot traceability with lot hold and recall, license-plate tracking, MRP, and multi-location bills of material and routings. Brought production scheduling for 100+ machines in three plants into the ERP. Migrated general-ledger history back to 2007.",
+          "Sponsored the Salesforce program: Sales Cloud integrated in real time with NAV, Service Cloud complaint cases linked to corrective and preventive action (CAPA), Pardot lead scoring, CPQ with contract generation and e-signature, and a tablet form for quality checks on the production floor.",
+          "In 2017 the company held its national sales meeting in-house for the first time. My department made the opening film and two training videos, on Salesforce Lightning and on the order-to-shipment process.",
+          "Ran the IT/IS team on documented procedures, a ticket queue and training records."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "管公司的資訊系統和三座工廠的 IT 團隊。這兩年多公司重新導入 ERP，Salesforce 從業務用到客服、行銷、品管，管理報表也集中到同一個 BI 平台。"
+        },
+        {
+         "ul": [
+          "負責 Microsoft Dynamics NAV 重新導入（2015 至 2017 年）的技術策略和系統架構，和一位工業工程背景的專案經理搭檔。範圍有總帳、採購、銷售與應收、生產、庫存、倉儲管理，以及和 Magento、Amazon 的電子商務整合。",
+          "導入完整的批號追溯、批號凍結與召回、棧板標籤（license plate）追蹤、物料需求規劃（MRP）、多據點的物料清單與製程路線。三座工廠 100 多台機器的生產排程納入 ERP，總帳歷史一路移轉回 2007 年。",
+          "發起 Salesforce 專案。Sales Cloud 和 NAV 即時整合，Service Cloud 的客訴案件連到矯正與預防措施（CAPA），Pardot 做名單評分，報價流程（CPQ）含合約產生和電子簽章，現場品檢用平板表單。",
+          "2017 年公司第一次自己辦全國業務會議，我的部門做了開場影片和兩支訓練影片，一支介紹 Salesforce Lightning，一支講接單到出貨的流程。",
+          "IT 團隊照書面 SOP 做事，工作走報修單，訓練都留紀錄。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "r-manufacturing-supervisor",
+      "title": {
+       "en": "IT Supervisor",
+       "zh": "資訊主任"
+      },
+      "period": {
+       "en": "Jan 2014 to Jul 2015",
+       "zh": "2014 年 1 月至 2015 年 7 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Promoted to lead a four-person IT team as the company grew from two plants to three and from 100 to 150 office users. Joined the management meetings and took over the IT budget."
+        },
+        {
+         "ul": [
+          "Completed the IT build-out of the newly constructed plant (2012 to 2015): 100+ workstations, 100+ IP phones, 100+ security cameras, 15+ network switches, 12 physical and 4 virtual servers, badge access at 10+ entry points tied to time cards, and shipping stations automated for UPS, FedEx and USPS.",
+          "Put IT service on a ticketing system with asset and license management, training records and written procedures, and introduced the team to the Lean and 5S practice I was trained in.",
+          "Built the Domo BI program to 100+ real-time KPI views for management, and started the Salesforce program (March 2014).",
+          "Extended machine data collection across packaging and filling lines."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "升主任，帶四個人的 IT 團隊。這段期間公司從兩座工廠變成三座，辦公室使用者從 100 人增加到 150 人，我開始參加管理會議，也接下 IT 預算。"
+        },
+        {
+         "ul": [
+          "完成新廠的 IT 建置（2012 至 2015 年）：100 多台工作站、100 多支 IP 電話、100 多支監視攝影機、15 台以上的網路交換器、12 台實體伺服器和 4 台虛擬伺服器、10 多個出入口的門禁（和考勤連動），還有 UPS、FedEx、USPS 的出貨站自動化。",
+          "IT 服務改走報修系統，資產和授權有人管，訓練紀錄和書面程序都建起來，我受過訓的精實管理和 5S 也帶進團隊。",
+          "Domo BI 做到 100 多個即時 KPI 畫面給管理階層看，2014 年 3 月啟動 Salesforce 專案。",
+          "機台資料蒐集擴大到包裝和充填產線。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "id": "r-manufacturing-specialist",
+      "title": {
+       "en": "IT Specialist",
+       "zh": "資訊專員"
+      },
+      "period": {
+       "en": "Jul 2010 to Jan 2014",
+       "zh": "2010 年 7 月至 2014 年 1 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "The company's first dedicated IT hire. I supported 100 office users in two plants and built the IT function from scratch."
+        },
+        {
+         "ul": [
+          "Wrote the first IT policy and set up the Windows domain, access control, plant Wi-Fi, IP telephony, company email and a networked time clock.",
+          "Migrated company email and collaboration to Google Apps (October 2011 to March 2012), with mobile devices managed from the admin console.",
+          "Led the wireless barcode warehouse project (February to July 2013): warehouse zones and bin locations, a bin-code labeling scheme for the racks, Zebra and Motorola scanners, and real-time receiving, picking and transfers.",
+          "Started the machine-monitoring project in 2012, with data-acquisition devices on packaging and filling machines writing to SQL Server."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "這是新設的職位，之前公司沒有專任的 IT。我支援兩座工廠、100 位辦公室使用者，IT 部門的運作從零開始建。"
+        },
+        {
+         "ul": [
+          "寫了第一版 IT 政策，建好 Windows 網域、存取控制、全廠無線網路、IP 電話、公司電子郵件和連網打卡鐘。",
+          "公司電子郵件和協作工具移轉到 Google Apps（2011 年 10 月至 2012 年 3 月），行動裝置從管理主控台管。",
+          "主導無線條碼倉儲專案（2013 年 2 月至 7 月），劃分倉儲區和儲位，設計貨架的儲位編碼和標籤，導入 Zebra 和 Motorola 掃描器，收貨、揀貨、調撥都即時入帳。",
+          "2012 年啟動機台監控專案，在包裝機和充填機上裝資料擷取裝置，資料寫進 SQL Server。"
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "projects": {
+  "heading": {
+   "en": "Projects",
+   "zh": "專案"
+  },
+  "lead": {
+   "en": "Each project opens to its full description.",
+   "zh": "每個專案點開是完整說明。"
+  },
+  "groups": [
+   {
+    "id": "p-independent",
+    "title": {
+     "en": "Independent work, 2026",
+     "zh": "獨立開發，2026"
+    },
+    "items": [
+     {
+      "name": {
+       "en": "Multi-AI Chat Desktop",
+       "zh": "Multi-AI Chat Desktop"
+      },
+      "period": {
+       "en": "2026",
+       "zh": "2026"
+      },
+      "href": "https://github.com/TED-H-com/multi-ai-chat-desktop",
+      "body": {
+       "en": [
+        {
+         "p": "A desktop application that puts four signed-in AI services (ChatGPT, Claude, Gemini and Grok) in one workspace, so one question can be drafted, reviewed and compared across the four assistants. It has guided reviews and checkpoints, and a saved run can be replayed against the live services."
+        },
+        {
+         "p": "It asks for no API keys and has no chat backend of its own. The provider pages it opens cannot reach the application's commands. Only the control panel can issue them, and a test in the build checks exactly that. Page selectors are updated as data, and an update cannot widen the set of sites the application may reach."
+        },
+        {
+         "p": "By December 2026 it had 170+ GitHub stars, 38 forks, 44 releases, issues reported by 13 outside users, and 28 merged pull requests from outside contributors."
+        },
+        {
+         "p": "Tauri 2, React, TypeScript, Rust. The Chrome side-panel version, Multi-AI Chat, coordinates the same four services across signed-in tabs and is listed on the Chrome Web Store."
+        }
+       ],
+       "zh": [
+        {
+         "p": "桌面應用程式，把 ChatGPT、Claude、Gemini、Grok 四個已登入的 AI 服務放在同一個工作空間，同一個問題可以交給四個助理起草、互相審查、比較。有引導式審查和檢查點，存下來的執行紀錄可以對線上服務重跑一次。"
+        },
+        {
+         "p": "它不要 API 金鑰，自己也沒有對話後端。它打開的 AI 網頁碰不到應用程式的指令，只有控制面板能下指令，建置時有一項測試專門檢查這件事。網頁選擇器當成資料來更新，更新的內容沒辦法讓應用程式連到原本範圍以外的網站。"
+        },
+        {
+         "p": "到 2026 年 12 月，GitHub 上有 170 多顆星、38 個 fork、44 個版本，13 位外部使用者回報過問題，合併了 28 個外部貢獻者的 pull request。"
+        },
+        {
+         "p": "Tauri 2、React、TypeScript、Rust。Chrome 側邊面板版叫 Multi-AI Chat，在已登入的分頁之間協調同樣四個服務，Chrome 線上應用程式商店有上架。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Control AI Chat",
+       "zh": "Control AI Chat"
+      },
+      "period": {
+       "en": "2026",
+       "zh": "2026"
+      },
+      "href": "https://github.com/TED-H-com/Control-AI-Chat",
+      "body": {
+       "en": [
+        {
+         "p": "Self-hosted AI chat for an organization that wants employees to use AI models under its own rules, with its own provider credentials."
+        },
+        {
+         "ul": [
+          "Model access goes by group: who may use which model.",
+          "Every prompt passes a gate before it reaches a provider, and every reply passes one before it reaches the user. Detection uses deterministic rules for personal identifiers, payment card and national ID numbers validated by checksum, keys and other secrets, and classification headers. Each rule maps to an action, from flag and redact to block or require approval.",
+          "Streamed replies are held back and checked again before they appear on screen.",
+          "Spend is reserved before each provider call and settled against actual usage afterwards, including when the user cancels mid-reply.",
+          "Each tenant has its own audit log. Every record carries the hash of the one before it, and a verifier reports a broken chain. Logs export as CSV, JSON or NDJSON, and retention rules support legal hold.",
+          "An OpenAI-compatible gateway puts programs through the same checks and budgets as people.",
+          "The interface is in English, Traditional Chinese and Japanese.",
+          "An online demo can be tried without signing in."
+         ]
+        },
+        {
+         "p": "TypeScript, Node.js, Hono, React, SQLite, Docker."
+        }
+       ],
+       "zh": [
+        {
+         "p": "自架的 AI 聊天系統，給想讓員工照公司規則用 AI 模型的組織，模型供應商的憑證組織自己準備。"
+        },
+        {
+         "ul": [
+          "誰能用哪個模型，依群組授權。",
+          "每一則提問送到供應商之前、每一則回覆顯示給使用者之前都要過關卡。偵測用確定性的規則，抓個人識別資料、用檢查碼驗過的信用卡號和身分證字號、金鑰這類機密，還有機密等級標頭，每條規則對應一個動作，從標記、遮蔽到阻擋或送交核准。",
+          "串流的回覆先扣住，再檢查一次才放到畫面上。",
+          "呼叫供應商之前先保留預算額度，結束後照實際用量結算，使用者中途取消也一樣結算。",
+          "每個租戶有自己的稽核紀錄，每筆紀錄帶著前一筆的雜湊值，附一支驗證程式，鏈斷了會回報。可以匯出 CSV、JSON 或 NDJSON，資料保留規則支援訴訟保全（legal hold）。",
+          "有相容 OpenAI 格式的閘道，程式來呼叫和人來用一樣，過同一套檢查，受同一套預算管。",
+          "介面有英文、繁體中文、日文。",
+          "有不用登入就能試的線上展示。"
+         ]
+        },
+        {
+         "p": "TypeScript、Node.js、Hono、React、SQLite、Docker。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "AI-Intune",
+       "zh": "AI-Intune"
+      },
+      "period": {
+       "en": "2026",
+       "zh": "2026"
+      },
+      "href": "https://github.com/TED-H-com/AI-Intune",
+      "body": {
+       "en": [
+        {
+         "p": "A self-hosted control plane for the machines that run AI coding agents. A Hub and an Agent on each machine record the machine's sign-in state, health, software versions and settings. Changes roll out in batches, to a Canary ring first and then to Stable."
+        },
+        {
+         "p": "The approach comes from device management, where a machine's own report of success is not proof. The Hub first compares the assigned settings with the settings the machine reports. Then a verifier on another host, holding its own credential, confirms the result, and only then does the change count as done. The verifier runs only the rules compiled into it; the Hub can name the job to check but cannot send it a command."
+        },
+        {
+         "p": "Operators work through a web console, a command-line tool or an MCP server. A write sent through MCP must match the preview the operator approved."
+        },
+        {
+         "p": "Go, SQLite, Docker. Linux is the production path. The macOS and Windows Agents are installed and checked in on CI runners for every pull request, but have not yet been accepted on real hardware. I set the design and the acceptance rules, and wrote the code with AI coding agents."
+        }
+       ],
+       "zh": [
+        {
+         "p": "自架的控制平台，管的是跑 AI 開發助理的機器。一個 Hub 加上每台機器上的 Agent，記錄每台機器的登入狀態、健康狀況、軟體版本和設定，變更分批推，先給 Canary 群組，再給 Stable 群組。"
+        },
+        {
+         "p": "做法從裝置管理搬過來，機器自己回報成功不算證明。Hub 先比對指派的設定和機器回報的設定，再由另一台主機上、拿著自己憑證的查核程式確認結果，這次變更才算完成。查核程式只跑編譯進去的規則，Hub 只能指定要查哪一項工作，沒辦法對它下指令。"
+        },
+        {
+         "p": "管理者可以用網頁主控台、命令列工具或 MCP 伺服器操作。透過 MCP 送出的寫入，必須和管理者核准過的那份預覽一致。"
+        },
+        {
+         "p": "Go、SQLite、Docker。Linux 已部署。macOS 和 Windows 的 Agent 每個 pull request 都會在 CI 的 runner 上安裝、報到，還沒在實機上驗收。設計和驗收規則是我訂的，程式和 AI 開發助理一起寫。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "AI-Sister",
+       "zh": "AI-Sister"
+      },
+      "period": {
+       "en": "2026",
+       "zh": "2026"
+      },
+      "href": "https://github.com/TED-H-com/AI-Sister",
+      "body": {
+       "en": [
+        {
+         "p": "A desktop memory assistant. It records the screen locally, reads the text with local OCR, and answers questions by searching those records. Every sentence of an answer names the record it came from, and the application discards the whole answer if any sentence cites a source that was not retrieved for that question."
+        },
+        {
+         "p": "Screen images never leave the machine. Text goes to an AI assistant only after the user consents, and only the passages that matched the question. The code is written so that the hand-off does not compile without a consent permit. A check on every build fails if the recording and core components gain an HTTP client."
+        },
+        {
+         "p": "Rust, Tauri 2, SQLite full-text search, local OCR. Alpha releases for Windows and Linux (X11)."
+        }
+       ],
+       "zh": [
+        {
+         "p": "桌面記憶助理。螢幕在本機錄，文字用本機的 OCR 辨識，回答問題時搜尋的就是這些紀錄。回答的每一句都標出是哪一筆紀錄來的，只要有一句引用的出處不在這次查到的資料裡，整個回答作廢。"
+        },
+        {
+         "p": "螢幕畫面不會離開這台電腦。要等使用者同意，符合問題的那幾段文字才會交給 AI 助理，而且程式寫成沒有拿到同意許可就編譯不過。每次建置還會檢查錄製和核心元件裡沒有任何 HTTP 用戶端。"
+        },
+        {
+         "p": "Rust、Tauri 2、SQLite 全文檢索、本機 OCR。目前是 Alpha 版，有 Windows 和 Linux（X11）。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "ai-security-scanner",
+       "zh": "ai-security-scanner"
+      },
+      "period": {
+       "en": "2026",
+       "zh": "2026"
+      },
+      "href": "https://github.com/TED-H-com/ai-security-scanner",
+      "body": {
+       "en": [
+        {
+         "p": "A desktop application, with agent skills, for running security checks. It runs 25 open-source scanners in containers that are pinned by digest and stripped of privileges, and merges their output into one report."
+        },
+        {
+         "ul": [
+          "What was checked is recorded separately from what was found. The report lists which checks completed, which were skipped and which failed, so \"no findings\" cannot be mistaken for \"everything was checked.\"",
+          "Each finding links back to the scanner output behind it.",
+          "A scan that touches external systems needs a scope grant that names the targets, accepts no wildcards and expires within 30 days.",
+          "Releases for Windows, macOS and Linux ship with a software bill of materials and build provenance."
+         ]
+        },
+        {
+         "p": "The open-source scanners do the detecting. The application schedules them, records the coverage and writes the report. Rust, Tauri 2, React."
+        }
+       ],
+       "zh": [
+        {
+         "p": "跑資安檢查用的桌面應用程式，附 Agent 用的 skill。25 種開源掃描工具在容器裡跑，容器用摘要值固定版本，特權也拿掉，結果合成一份報告。"
+        },
+        {
+         "ul": [
+          "查了哪些和查到什麼分開記錄。報告會列出哪些檢查跑完、哪些略過、哪些失敗，免得把「沒有發現」看成「都查過了」。",
+          "每一項發現都連回背後那份掃描輸出。",
+          "會碰到外部系統的掃描要先有授權範圍，裡面寫明目標，不接受萬用字元，最長 30 天到期。",
+          "Windows、macOS、Linux 的版本都附軟體物料清單（SBOM）和建置來源證明。"
+         ]
+        },
+        {
+         "p": "抓問題的是那些開源掃描工具，這個應用程式負責調度、記錄涵蓋範圍、出報告。Rust、Tauri 2、React。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Freedom Platform (FreeTWAI)",
+       "zh": "Freedom Platform（自由工坊 FreeTWAI）"
+      },
+      "period": {
+       "en": "Sep 2026 to Present",
+       "zh": "2026 年 9 月至今"
+      },
+      "role": {
+       "en": "Primary author and accountable maintainer",
+       "zh": "主要作者與負責維護者"
+      },
+      "href": "https://github.com/FreeTWAI/freedom-platform",
+      "body": {
+       "en": [
+        {
+         "p": "The platform behind freetwai.com. FreeTWAI is a community where members choose a guild, pick up skill books (each one a repository), and form squads to build projects. The platform has sign-up and sign-in, guilds and skill books, member privacy settings, squads, draft supply and shop listings, shared-project collaboration and access management. It also has a scoped API, so a member's own AI agent can act inside limits the member sets."
+        },
+        {
+         "p": "I am the primary author and the accountable maintainer of the platform code, the CI and the release tooling. I wrote about half of its 960+ merged pull requests and reviewed 110 of the ones written by others. About ten other members wrote the rest."
+        },
+        {
+         "ul": [
+          "A member's agent is denied by default. It can do only what an allowlist permits, and its first public post waits until the member confirms in a browser.",
+          "A release that has not passed its checks does not go out. Only the results for that exact version count, and a newer failed run overrides an older success.",
+          "CI does not trust the code under test, and every third-party action is pinned to a commit."
+         ]
+        },
+        {
+         "p": "TypeScript, Hono on Node.js and Cloudflare Workers, PostgreSQL, React. The project is still incubating. Checkout, payment collection and general agent execution are not live yet."
+        }
+       ],
+       "zh": [
+        {
+         "p": "自由工坊（freetwai.com）背後的平台。自由工坊是一個社群，會員選公會，領技能書（每本技能書是一個 repo），再組小隊把作品做出來。平台有註冊和登入、公會和技能書、會員隱私設定、小隊、供貨和商店草稿、作品共創和存取管理，還有一組限定範圍的 API，會員自己的 AI Agent 可以在會員畫好的界線裡行動。"
+        },
+        {
+         "p": "平台的程式、CI、發布工具，我是主要作者，也負責維護。960 多個已合併的 pull request 裡大約一半是我寫的，別人寫的我審過 110 個，其餘出自十位左右的成員。"
+        },
+        {
+         "ul": [
+          "會員的 Agent 預設什麼都不能做，只能做允許清單上的事，第一次公開發文要等會員本人在瀏覽器按確認。",
+          "發布前的檢查沒過就不放行。只認這個版本自己的檢查結果，新的失敗紀錄會蓋過舊的成功紀錄。",
+          "CI 不信任受測的程式碼，第三方 action 全部固定在特定的 commit。"
+         ]
+        },
+        {
+         "p": "TypeScript、Hono（Node.js 與 Cloudflare Workers）、PostgreSQL、React。專案還在孵化階段，正式結帳、代收款、通用的 Agent 執行授權都還沒上線。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Agent Resource Planning: Running AI Agents on an ERP",
+       "zh": "Agent Resource Planning：在 ERP 上營運 AI Agent"
+      },
+      "period": {
+       "en": "Mar 2026",
+       "zh": "2026 年 3 月"
+      },
+      "href": {
+       "en": "https://www.ted-h.com/blog/my-thoughts-1/from-mesh-collapse-to-316-pass-116",
+       "zh": "https://www.ted-h.com/zh_TW/blog/my-thoughts-1/from-mesh-collapse-to-316-pass-116"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "A four-agent mesh failed, then a GitHub Issues dispatcher failed. So I moved the agents onto Odoo ERP: Odoo is the system of record and the agents do the work."
+        },
+        {
+         "p": "Agents are employees, 52 skills are executable SOPs, tasks are work orders, and automation rules trigger the next step. Data moves through the database, and a language model is called only at steps that need judgment. Each gate is one of three kinds: automatic check, model judgment or human approval."
+        },
+        {
+         "p": "The first full run reported 153 PASS and 0 FAIL. When I opened the output, 80 of the answers began with \"I cannot\" and had passed only because they were long enough. With honest scoring, the first round was 86 of 170 steps, 51%."
+        },
+        {
+         "p": "Steps the ERP handles natively had been marked SIMULATE and skipped. Once an agent had to read the result back and verify it, the count across 70 business processes went from 145 of 336 steps to 316 (94%). The other 20 are duplicate prevention working as designed."
+        },
+        {
+         "p": "I wrote it up in \"From Mesh Collapse to 316 PASS.\""
+        }
+       ],
+       "zh": [
+        {
+         "p": "一開始四個 Agent 用 mesh 架構各做各的，後來改用 GitHub Issues 派工，兩種都失敗。所以我把 Agent 搬到 Odoo ERP 上，Odoo 當 System of Record，Agent 負責執行。"
+        },
+        {
+         "p": "Agent 是員工，52 個 skill 是可以執行的 SOP，任務是工單，下一步由自動化規則觸發。資料流走資料庫，要判斷的步驟才叫 LLM，每個步驟可以設三種關卡之一：自動檢查、LLM 判斷、人工核准。"
+        },
+        {
+         "p": "第一次跑完，報表是 153 PASS、0 FAIL。我打開 output 看，有 80 個回答開頭都是「I cannot」，只因為字數夠長就被判 PASS。加上誠實評分，第一輪是 170 步過 86 步，51%。"
+        },
+        {
+         "p": "另一個洞是 ERP 原生處理的步驟，原本直接標成 SIMULATE 跳過。改成 Agent 一定要讀回結果、驗證過之後，70 個業務流程、336 步從過 145 步變成過 316 步（94%），剩下 20 步是去重機制照設計擋下來的。"
+        },
+        {
+         "p": "寫在〈從 Mesh 崩盤到 316 PASS〉。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Agent Governance Enforced by Hooks and Gates",
+       "zh": "用 hook 和 gate 強制執行的 Agent 治理"
+      },
+      "period": {
+       "en": "Apr 2026",
+       "zh": "2026 年 4 月"
+      },
+      "href": {
+       "en": "https://www.ted-h.com/blog/my-thoughts-1/make-the-bypass-impossible-not-just-discouraged-117",
+       "zh": "https://www.ted-h.com/zh_TW/blog/my-thoughts-1/make-the-bypass-impossible-not-just-discouraged-117"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "I rewrote my whole Claude Code toolkit after finding that an agent could know the rules perfectly well and still get around them."
+        },
+        {
+         "ul": [
+          "Gates sit at the state transitions: commit, task completion and review completion. A gate checks concrete conditions; it does not rely on the agent's self-discipline.",
+          "A convergence gate will not close a task while a review is pending, scope has been cut or tests were skipped, unless a written waiver gives the reason, the risk and an expiry.",
+          "Before design moves to implementation, or review to commit, at least one concrete risk or one rejected alternative has to be written down.",
+          "Three models review each other's specs and code. Hooks and Python enforce what must be controlled, and documents advise where judgment is needed.",
+          "Work logs can be messy. When a task ends, the verified conclusions go into small, searchable handover records for the next task."
+         ]
+        },
+        {
+         "p": "More than 30,000 lines, 99% Python. The essays are \"Make the Bypass Impossible, Not Just Discouraged\" and \"A Painful Decision: Rewriting Claude-lobot.\""
+        }
+       ],
+       "zh": [
+        {
+         "p": "自己的 Claude Code 工具組整個重寫了一次。起因是我發現 Agent 明明知道規則，還是繞得過去。"
+        },
+        {
+         "ul": [
+          "commit、任務完成、review 完成這幾個狀態轉換的地方都設了 gate。Gate 檢查具體條件，不是靠 Agent 自律。",
+          "收斂 gate：還有 review 沒做完、範圍被縮小、測試被跳過，就不准結案。要放行得寫下豁免的理由、風險和到期條件。",
+          "從設計進實作、從 review 進 commit 之前，至少要寫下一項具體的風險，或一個被否決的替代方案。",
+          "spec 和 code 由三個模型互相 review。必須控制的事用 hook 和 Python 做成 enforced，真的需要判斷的才寫在文件裡當 advisory。",
+          "工作日誌亂沒關係，任務結束時把驗證過的結論寫成小而搜得到的 handover 紀錄，交代給下一個任務。"
+         ]
+        },
+        {
+         "p": "超過 30,000 行，99% 是 Python。寫在〈讓繞過不可能，而不只是不建議〉和〈痛苦的決定：重寫 Claude-lobot〉兩篇。"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "p-security",
+    "title": {
+     "en": "Petrochemical manufacturer, 2021 to present",
+     "zh": "石化製造商，2021 年至今"
+    },
+    "items": [
+     {
+      "name": {
+       "en": "Security Operations: SIEM, SOC and MDR",
+       "zh": "資安維運：SIEM、SOC 與 MDR"
+      },
+      "period": {
+       "en": "Sep 2021 to Present",
+       "zh": "2021 年 9 月至今"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "This started with the cybersecurity gap analysis I wrote in 2021. In 2022 I evaluated SIEM platforms and managed SOC providers and co-wrote the implementation recommendation. Then I worked with the provider to bring log sources into monitoring, checked that each one sent the logs it should, and set up the daily review of alerts and incidents."
+        },
+        {
+         "p": "In 2024 I led a re-evaluation of the service, and management approved the recommendation in December. In the first quarter of 2025 the endpoint agents and log sources moved to a managed detection and response (MDR) service, and I wrote the decommission plan for the old SIEM. Since May 2025 I have sent a daily security report and held a weekly vulnerability review."
+        }
+       ],
+       "zh": [
+        {
+         "p": "這件事從我 2021 年寫的那份資安差距分析開始。2022 年評估 SIEM 平台和代管 SOC 廠商，共同撰寫導入建議，再和廠商把日誌來源接進監控，每個來源該送的日誌有沒有送到我逐一確認過，每天檢視警示和事件的做法也在那時候定下來。"
+        },
+        {
+         "p": "2024 年我主辦這套服務的重新評估，建議案 12 月獲管理階層核准。2025 年第一季端點代理程式和日誌來源移轉到代管偵測與回應（MDR）服務，我寫了舊 SIEM 的除役計畫。同年 5 月起每天發資安報告，每週開弱點檢討。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Endpoint and Identity Controls: Intune, Conditional Access, MFA, PIM",
+       "zh": "端點與身分控制：Intune、條件式存取、MFA、PIM"
+      },
+      "period": {
+       "en": "Jan 2022 to Present",
+       "zh": "2022 年 1 月至今"
+      },
+      "body": {
+       "en": [
+        {
+         "ul": [
+          "Microsoft Intune with Windows Autopilot and hybrid join: convened the weekly working sessions and policy reviews in 2022, reconciled users against managed devices and enrollment scope in 2023, and organized user training in 2025.",
+          "Designed and tested Conditional Access and multi-factor authentication policies with colleagues, and reported testing complete in February 2023.",
+          "Coordinated the endpoint detection and response (EDR) rollout in 2022 and the switch from alert-only to active response in January 2023.",
+          "Wrote the operating guidance for Privileged Identity Management (PIM) with just-in-time elevation in 2026.",
+          "Review application consent requests in Microsoft Entra ID."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "ul": [
+          "Microsoft Intune 和 Windows Autopilot（混合加入）：2022 年每週召集工作會議、審政策，2023 年核對使用者、受管裝置和註冊範圍，2025 年安排使用者訓練。",
+          "和同事共同設計並測試條件式存取與多因素驗證的政策，2023 年 2 月回報測試完成。",
+          "協調端點偵測與回應（EDR）在 2022 年導入，2023 年 1 月由「僅警示」改成「主動回應」。",
+          "2026 年寫了特權身分管理（PIM）和即時授權的作業指引。",
+          "審查 Microsoft Entra ID 的應用程式授權申請。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Microsoft 365 Collaboration: Office 365, SharePoint Online and Teams",
+       "zh": "Microsoft 365 協作：Office 365、SharePoint Online 與 Teams"
+      },
+      "period": {
+       "en": "Sep 2021 to Present",
+       "zh": "2021 年 9 月至今"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "I evaluated Office 365 in 2021, planned the 2022 mailbox migration with the team, and supported users through their first sign-in."
+        },
+        {
+         "p": "I recommended moving to SharePoint Online in 2023 and carried it out from 2024 to 2026: sites and permissions, groups and access, then demos, workshops, cross-unit pilots and department training. I wrote an evaluation of which work fits the platform and which should use other tools."
+        },
+        {
+         "p": "Since 2025 I have been headquarters lead for the cross-site Microsoft Teams program. We reconciled contact data, tested within IT, then piloted. I made the training material and demo videos myself, revised them from learner feedback, and scheduled manager and user training in phases."
+        },
+        {
+         "p": "In 2026 I led the options analysis for cross-site Microsoft 365 collaboration: what each option means for identity synchronization, administrative ownership and support. I also convene the cross-site and management progress meetings."
+        }
+       ],
+       "zh": [
+        {
+         "p": "2021 年評估 Office 365，2022 年和團隊規劃信箱移轉，移轉時協助使用者完成第一次登入。"
+        },
+        {
+         "p": "SharePoint Online 我在 2023 年提出移轉建議，2024 到 2026 年執行，設計網站和權限，建群組和存取設定，辦示範、工作坊、跨單位試行、部門訓練，還寫了一份評估，說明哪些工作適合放在這個平台，哪些該用別的工具。"
+        },
+        {
+         "p": "Microsoft Teams 是跨廠區的專案，2025 年起我是總部這邊的負責人。先核對通訊錄資料，IT 部門內測，再試行。教材和示範影片我自己準備，照學員的回饋改過，主管和使用者的訓練分階段排。"
+        },
+        {
+         "p": "2026 年主辦跨廠區 Microsoft 365 協作的方案分析，比較各方案對身分同步、管理權責和支援有什麼影響，也召集跨廠區和管理階層的進度會議。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Security Awareness Program",
+       "zh": "資安意識訓練"
+      },
+      "period": {
+       "en": "2022 to Present",
+       "zh": "2022 年至今"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "I started simulated phishing in 2022 and wrote the guidance employees follow when a suspicious message arrives. Two years later the team and I built a new course. In 2025 I brought in a new awareness platform and set its tracking rules: new-hire training, a course and a simulated phish every quarter, reminders, and archived results. A colleague and I also built a custom data-protection course."
+        }
+       ],
+       "zh": [
+        {
+         "p": "2022 年開始做釣魚演練，同時寫了員工收到可疑信件時的通報指引，兩年後和團隊做了新課程。2025 年導入新的資安意識平台，追蹤規則是我訂的：新進人員要受訓，每季有課程和釣魚演練，沒完成的會收到催辦提醒，結果都存檔。另外和同事合作開發了一門自訂的資料保護課程。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Security Validation: Red-Team Test and WAF Enforcement",
+       "zh": "資安驗證：紅隊演練與 WAF 阻擋模式"
+      },
+      "period": {
+       "en": "2025",
+       "zh": "2025 年"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "I compared three red-team providers and chose one. The test was scoped as assumed breach: the testers start with the access an intruder would have after a first compromise. I followed up on the findings."
+        },
+        {
+         "p": "The same year the web application firewall went from detection to prevention."
+        }
+       ],
+       "zh": [
+        {
+         "p": "比較了三家紅隊廠商，選定一家，測試範圍訂成「假設已遭入侵」，也就是測試人員一開始就拿到入侵者得手之後會有的存取權。測完後我追蹤各項發現有沒有改善。"
+        },
+        {
+         "p": "同一年，網頁應用程式防火牆由偵測模式改成阻擋模式。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Security Policy and Incident Response Plan",
+       "zh": "資安政策與事件應變計畫"
+      },
+      "period": {
+       "en": "2022 to Present",
+       "zh": "2022 年至今"
+      },
+      "body": {
+       "en": [
+        {
+         "ul": [
+          "2022: drafted the first Cyber Security SOP and Incident Response Plan, and the company's response to the federal \"Shields Up\" advisory, with target dates for MFA, device management, SIEM, disk encryption and Conditional Access.",
+          "2023: wrote the Wi-Fi security infrastructure and policy document.",
+          "2025: drafted the Cybersecurity and Incident Response Plan with an outside consultant and reviewers from other sites.",
+          "2026: updating the cybersecurity guideline against NIST and ISO references and evaluating a password policy aligned with NIST guidance."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "ul": [
+          "2022 年：起草第一版資安作業程序和事件應變計畫，也執筆公司對美國聯邦「Shields Up」通告的回應，訂出多因素驗證、裝置管理、SIEM、磁碟加密、條件式存取的目標日期。",
+          "2023 年：寫了無線網路安全架構與政策文件。",
+          "2025 年：和外部顧問、其他廠區的審閱者合作起草《資安與事件應變計畫》。",
+          "2026 年：對照 NIST 和 ISO 的參考文件更新資安準則，並評估符合 NIST 指引的密碼政策。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Cloud Telephony Migration",
+       "zh": "雲端電話移轉"
+      },
+      "period": {
+       "en": "Dec 2022 to Dec 2023",
+       "zh": "2022 年 12 月至 2023 年 12 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "In December 2022 I took over replacing the on-premises phone system. I submitted the recommendation and got the contract through legal review and signed within days, before the quote expired."
+        },
+        {
+         "p": "In 2023 I led the migration to a cloud phone service with the integrator. We surveyed extensions, fax lines and call forwarding one department at a time, held pilot sessions, and ported the numbers in waves."
+        }
+       ],
+       "zh": [
+        {
+         "p": "2022 年 12 月接手機房電話系統的汰換案。我交了建議報告，幾天之內走完法務審閱、簽好約，趕在報價到期之前。"
+        },
+        {
+         "p": "2023 年和系統整合商共同主導雲端電話的移轉，一個部門一個部門調查分機、傳真線路和轉接設定，辦了試行說明，號碼分批移轉。"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "p-manufacturing",
+    "title": {
+     "en": "Wet-wipes manufacturer, 2010 to 2019",
+     "zh": "濕紙巾製造商，2010 至 2019 年"
+    },
+    "items": [
+     {
+      "name": {
+       "en": "ERP Re-implementation: Microsoft Dynamics NAV",
+       "zh": "ERP 重新導入：Microsoft Dynamics NAV"
+      },
+      "period": {
+       "en": "Jul 2015 to Jul 2017",
+       "zh": "2015 年 7 月至 2017 年 7 月"
+      },
+      "role": {
+       "en": "Technology strategy and systems architecture",
+       "zh": "技術策略與系統架構"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "As IT Manager I led the technology strategy and systems architecture. My partner was the project manager, an industrial engineer, who ran stakeholder alignment, status tracking and Agile coordination."
+        },
+        {
+         "p": "The work was process redesign, system migration and cross-department integration. We re-implemented the core modules (General Ledger, Purchasing, Sales & Receivables, Production, Inventory Management and Warehouse Management) and integrated them with Magento and Amazon."
+        },
+        {
+         "p": "It added what the old system lacked: full lot traceability, lot hold and recall, license-plate tracking, document notifications, MRP planning, multi-location bills of material and routings, and production scheduling for 100+ machines in three plants."
+        },
+        {
+         "p": "Data migration kept financial and operational history, including general-ledger history back to 2007. The team also scoped the customizations, configured NAV Extended Pack features and coordinated the external consultants."
+        },
+        {
+         "p": "Afterwards the plants worked to one set of operating procedures, and planning, reporting and traceability all read from the same records."
+        }
+       ],
+       "zh": [
+        {
+         "p": "當時我是資訊經理，負責技術策略和系統架構，搭檔是專案經理（工業工程師），利害關係人協調、進度追蹤、敏捷式的專案協作由專案經理負責。"
+        },
+        {
+         "p": "做的事有流程重新設計、系統移轉、跨部門整合。重新導入的核心模組是總帳、採購、銷售與應收、生產、庫存管理、倉儲管理，再和 Magento、Amazon 整合。"
+        },
+        {
+         "p": "以前沒有、這次才有的功能：完整的批號追溯、批號凍結與召回、棧板標籤（license plate）追蹤、單據通知、物料需求規劃（MRP）、多據點的物料清單與製程路線，還有三座工廠 100 多台機器的生產排程。"
+        },
+        {
+         "p": "資料移轉把財務和營運歷史留了下來，總帳回溯到 2007 年。團隊還界定了客製範圍，設定 NAV Extended Pack 的功能，協調外部顧問。"
+        },
+        {
+         "p": "導入後各廠照同一套作業程序做事，規劃、報表、追溯查的是同一份紀錄。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Business Intelligence and KPI Program on Domo",
+       "zh": "Domo 商業智慧與 KPI 專案"
+      },
+      "period": {
+       "en": "Jul 2013 to Jul 2019",
+       "zh": "2013 年 7 月至 2019 年 7 月"
+      },
+      "role": {
+       "en": "Project leader",
+       "zh": "專案負責人"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Project leader for the company-wide business intelligence program. Six departments (Finance, Operations, Sales, HR, Marketing and Production) used one cloud analytics platform. People used its data in the monthly, quarterly and annual executive meetings, in department reviews and in day-to-day operations."
+        },
+        {
+         "p": "The data came from Microsoft Dynamics NAV, Salesforce and internal databases through Domo ETL, SQL transforms and native connectors."
+        },
+        {
+         "p": "Leadership reviewed about 100 indicators, narrowed from more than 500 candidates:"
+        },
+        {
+         "ul": [
+          "Finance: accounts receivable turnover, gross margin by business unit, cash-to-cash cycle, contribution margin.",
+          "Sales: product-line profitability, sales by manager by business unit, sales pipeline by bucket (RDD) for forecasting.",
+          "Operations and production: production downtime, yield, on-time delivery.",
+          "Warehouse and supply chain: inventory turnover, order fulfillment lead time, stock accuracy."
+         ]
+        },
+        {
+         "p": "When the owners prepared the company for sale, due diligence took its current operating data from this platform."
+        }
+       ],
+       "zh": [
+        {
+         "p": "全公司商業智慧專案的負責人。財務、營運、業務、人資、行銷、生產六個部門用同一個雲端分析平台，每月、每季、年度的經營會議，部門檢討，平常盯營運，看的都是這裡的資料。"
+        },
+        {
+         "p": "資料從 Microsoft Dynamics NAV、Salesforce 和內部資料庫來，用 Domo 的 ETL、SQL 轉換和原生連接器接進來。"
+        },
+        {
+         "p": "500 多項候選指標收斂成大約 100 項，給經營團隊檢討："
+        },
+        {
+         "ul": [
+          "財務：應收帳款週轉率、各事業單位毛利率、現金循環週期、邊際貢獻率。",
+          "業務：產品線獲利、各事業單位各業務主管的銷售額、依時段分組（RDD）的銷售漏斗，用於預測。",
+          "營運與生產：停機時間、良率、準時交貨率。",
+          "倉儲與供應鏈：存貨週轉率、訂單履行前置時間、庫存準確率。"
+         ]
+        },
+        {
+         "p": "業主準備出售公司時，盡職調查要的即時營運資料就從這個平台出。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Salesforce: Sales, Service, Marketing and Quality on One Platform",
+       "zh": "Salesforce：業務、客服、行銷與品管同一平台"
+      },
+      "period": {
+       "en": "Mar 2014 to Jun 2018",
+       "zh": "2014 年 3 月至 2018 年 6 月"
+      },
+      "role": {
+       "en": "Project sponsor",
+       "zh": "專案發起人"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "I started this program and set its direction, then led the departments in putting sales, service, marketing, production and quality control on one platform."
+        },
+        {
+         "ul": [
+          "Sales Cloud was rebuilt around the business units and integrated in real time with Microsoft Dynamics NAV through a third-party connector. Senior management got pipeline and forecast dashboards.",
+          "Service Cloud handled customer complaint cases, logged email from Gmail, and fed a complaint-to-CAPA module.",
+          "Pardot lead scores synced to Salesforce, campaigns ran in Engagement Studio, and the marketing team was trained to run them on its own.",
+          "CPQ sat inside the Opportunity workflow, so quote, contract and e-signature were done in one pass.",
+          "Custom applications and objects covered internal workflows and cross-department project tracking.",
+          "Operators recorded production data straight into Salesforce from a tablet quality-control form, and supervisors and engineers watched machine-level performance on a real-time dashboard."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "我發起這個專案、定方向，再帶著各部門把業務、客服、行銷、生產、品管放到同一個平台上。"
+        },
+        {
+         "ul": [
+          "Sales Cloud 照事業單位重新設計，用第三方連接器和 Microsoft Dynamics NAV 即時整合，高階主管有銷售漏斗和預測的儀表板可看。",
+          "Service Cloud 管客訴案件，Gmail 往來的信也記在案件裡，另外做了一個從客訴接到矯正與預防措施（CAPA）的模組。",
+          "Pardot 的名單評分同步到 Salesforce，行銷活動用 Engagement Studio 跑，行銷團隊受訓後自己操作。",
+          "報價流程（CPQ）做在商機流程裡，報價、產生合約、電子簽章一次走完。",
+          "內部流程和跨部門的專案追蹤用自訂的應用程式和物件做。",
+          "作業員用平板上的品檢表單直接把生產資料記進 Salesforce，主管和工程師從即時生產儀表板看每台機器的表現。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "EUMS: Equipment Utilization Management System (MES)",
+       "zh": "EUMS 設備稼動管理系統（MES）"
+      },
+      "period": {
+       "en": "Jul 2012 to Jul 2016",
+       "zh": "2012 年 7 月至 2016 年 7 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "A custom manufacturing execution system for watching machine efficiency and production status."
+        },
+        {
+         "ul": [
+          "Data acquisition devices on more than 100 packaging and filling machines captured production data in real time and wrote it to a SQL Server database.",
+          "Daily OEE (overall equipment effectiveness) reports were generated automatically and replaced manual work reporting.",
+          "Barcode scanners and a collection server fed a web portal that monitored machines in real time, recorded starts and stops automatically, sent emergency alerts and pushed firmware updates remotely.",
+          "It supported several plants and user permissions, and could integrate with ERP, advanced planning and shop-floor control systems."
+         ]
+        },
+        {
+         "p": "Operations used the live views and the history to schedule, to track operator performance and to cut unplanned downtime."
+        }
+       ],
+       "zh": [
+        {
+         "p": "客製的製造執行系統，用來看機台效率和生產狀況。"
+        },
+        {
+         "ul": [
+          "100 多台包裝機和充填機都裝了資料擷取裝置，生產資料即時擷取，寫進 SQL Server。",
+          "設備綜合效率（OEE）報表每天自動產出，不用再人工報工。",
+          "硬體有條碼掃描器和資料蒐集伺服器，軟體是網頁入口，能即時監控機台、自動記錄開機和停機、發緊急警示、遠端更新韌體。",
+          "支援多廠和使用者權限，可以和 ERP、先進排程、現場管制系統整合。"
+         ]
+        },
+        {
+         "p": "營運單位用即時畫面和歷史資料排程、追蹤作業員表現、減少非計畫性停機。"
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "IT Infrastructure for a New Manufacturing Plant",
+       "zh": "新建工廠的資訊基礎建設"
+      },
+      "period": {
+       "en": "Jul 2012 to Jul 2015",
+       "zh": "2012 年 7 月至 2015 年 7 月"
+      },
+      "role": {
+       "en": "Lead",
+       "zh": "負責人"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Led the IT setup for a newly built plant, from network design to the systems people used on their first day."
+        },
+        {
+         "ul": [
+          "Deployed 100+ workstations, 100+ IP phones (Toshiba and IPitomy), 100+ security cameras, 15+ network switches, 12 physical servers and 4 virtual servers.",
+          "Badge access control at 10+ entry points, integrated with the time-card system.",
+          "Shipping automation for UPS, FedEx and USPS.",
+          "Core services: Active Directory, Google Workspace, Microsoft Office 365 and the Toshiba IP Edge phone system.",
+          "An internal employee portal, a ticketing system (Zendesk), Dropbox, Box and the floor equipment utilization system.",
+          "Low-voltage wiring and testing, fixed-asset tracking, and remote desktop support for users at other sites."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "主導一座新蓋工廠的 IT 建置，從網路設計做到開工第一天同仁要用的系統。"
+        },
+        {
+         "ul": [
+          "建置 100 多台工作站、100 多支 IP 電話（Toshiba 與 IPitomy）、100 多支監視攝影機、15 台以上的網路交換器、12 台實體伺服器和 4 台虛擬伺服器。",
+          "10 多個出入口的門禁，和考勤系統連動。",
+          "UPS、FedEx、USPS 的出貨自動化。",
+          "核心服務：Active Directory、Google Workspace、Microsoft Office 365 和 Toshiba IP Edge 電話系統。",
+          "內部員工入口網站、報修系統（Zendesk）、Dropbox、Box 和現場的設備稼動管理系統。",
+          "弱電佈線和測試、固定資產追蹤，其他廠區的使用者用遠端桌面支援。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Warehouse Management: Wireless Barcode System",
+       "zh": "倉儲管理：無線條碼系統"
+      },
+      "period": {
+       "en": "Feb 2013 to Jul 2013",
+       "zh": "2013 年 2 月至 2013 年 7 月"
+      },
+      "role": {
+       "en": "Lead",
+       "zh": "負責人"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Led the rollout of a wireless barcode system that covered every warehouse zone and bin location in the plant."
+        },
+        {
+         "ul": [
+          "We used Zebra and Motorola scanners and designed our own bin stickers and bin codes for the storage racks.",
+          "Operators scanned items where they worked and every scan updated inventory. Receiving, picking and transfers were posted as they happened, which cut out manual entry and the mistakes that came with it.",
+          "Wireless coverage in every storage area let us see where stock had moved and keep tighter control of material handling."
+         ]
+        }
+       ],
+       "zh": [
+        {
+         "p": "主導廠內無線條碼系統的導入，各倉儲區和儲位都涵蓋在內。"
+        },
+        {
+         "ul": [
+          "掃描器用 Zebra 和 Motorola，貨架上的儲位標籤和儲位編碼我們自己設計。",
+          "作業員在現場掃品項，掃一次系統庫存就更新一次。收貨、揀貨、調撥都是當下入帳，省掉人工輸入，也少了輸入的錯。",
+          "無線網路涵蓋所有儲區，庫存搬到哪裡隨時查得到，物料搬運也管得比以前緊。"
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "name": {
+       "en": "Google Workspace Migration",
+       "zh": "Google Workspace 移轉"
+      },
+      "period": {
+       "en": "Oct 2011 to Mar 2012",
+       "zh": "2011 年 10 月至 2012 年 3 月"
+      },
+      "body": {
+       "en": [
+        {
+         "p": "Migrated corporate email and collaboration to Google Workspace (then Google Apps for Work)."
+        },
+        {
+         "ul": [
+          "Spam and phishing were filtered in the cloud. Users were managed centrally, with accounts and mobile devices handled from the Google Admin Console.",
+          "Departments shared work in Drive, Calendar, Docs, Sheets and Slides.",
+          "Office PCs were upgraded to Microsoft Office 2013 for compatibility."
+         ]
+        },
+        {
+         "p": "In the 2018 ransomware incident, the mail and files held in these cloud services were not affected."
+        }
+       ],
+       "zh": [
+        {
+         "p": "公司的電子郵件和協作工具移轉到 Google Workspace（當時叫 Google Apps for Work）。"
+        },
+        {
+         "ul": [
+          "垃圾信和釣魚信在雲端就濾掉，使用者集中管理，開帳號和管行動裝置都在 Google 管理主控台做。",
+          "各部門用雲端硬碟、日曆、文件、試算表、簡報協作。",
+          "辦公室的電腦升級到 Microsoft Office 2013，確保相容。"
+         ]
+        },
+        {
+         "p": "2018 年遭勒索軟體攻擊時，放在這些雲端服務裡的郵件和檔案沒有受影響。"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "education": {
+  "heading": {
+   "en": "Education",
+   "zh": "學歷"
+  },
+  "items": [
+   {
+    "school": {
+     "en": "Florida Institute of Technology",
+     "zh": "佛羅里達理工學院（Florida Institute of Technology）"
+    },
+    "degree": {
+     "en": "M.S., Computer Information Systems",
+     "zh": "電腦資訊系統碩士"
+    },
+    "period": {
+     "en": "2009 to 2010 · GPA 3.8",
+     "zh": "2009 至 2010 · GPA 3.8"
+    },
+    "body": {
+     "en": [
+      {
+       "p": "My capstone project was a browser assistant toolbar that answered one query across three services (YouTube, ESPN and Google). I also designed a way to hand a question to a person when the program could not answer it. The cross-service search was implemented; the hand-off stayed at the design stage."
+      },
+      {
+       "p": "Activities: officer, Taiwanese Student Association."
+      }
+     ],
+     "zh": [
+      {
+       "p": "畢業專題是一個瀏覽器助理工具列，一次查詢可以跨 YouTube、ESPN、Google 三個服務回答，程式答不出來時把問題轉給真人的機制也設計了。跨服務查詢有實作出來，轉給真人那一段停在設計。"
+      },
+      {
+       "p": "社團：台灣同學會幹部。"
+      }
+     ]
+    }
+   },
+   {
+    "school": {
+     "en": "National Central University, Taiwan",
+     "zh": "國立中央大學"
+    },
+    "degree": {
+     "en": "B.S., Computer Science and Information Engineering",
+     "zh": "資訊工程學系學士"
+    },
+    "period": {
+     "en": "2003 to 2008",
+     "zh": "2003 至 2008"
+    },
+    "body": {
+     "en": [
+      {
+       "p": "Activities: 19th president of NCUGF, the university's community outreach volunteer organization. President, Kaohsiung Student Association. Developer and later chief administrator of a long-running LPMud. In 2007 I moved its server from FreeBSD to Ubuntu with the senior developers."
+      }
+     ],
+     "zh": [
+      {
+       "p": "社團：NCUGF 第 19 屆社長、高雄校友會會長。在 LPMud《失落的國度》當巫師寫程式，後來當 arch（最高管理者），2007 年和資深巫師一起把伺服器從 FreeBSD 搬到 Ubuntu。"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "writing": {
+  "heading": {
+   "en": "Writing",
+   "zh": "文章"
+  },
+  "items": [
+   {
+    "title": {
+     "en": "Does Your Company Have a Management Policy for AI Yet?",
+     "zh": "你的公司有面對 AI 的管理政策了嗎？"
+    },
+    "sub": {
+     "en": "Legal user, legal tools, a path that looks like an attacker's.",
+     "zh": "合法的人，合法的工具，一條像攻擊者的路。"
+    },
+    "date": {
+     "en": "June 14, 2026",
+     "zh": "2026 年 6 月 14 日"
+    },
+    "slug": "does-your-company-have-a-management-policy-for-ai-yet-121"
+   },
+   {
+    "title": {
+     "en": "A Painful Decision: Rewriting Claude-lobot",
+     "zh": "痛苦的決定：重寫 Claude-lobot"
+    },
+    "sub": {
+     "en": "An agent system of enforcement-based governance",
+     "zh": "強制性執法治理的 Agent 系統"
+    },
+    "date": {
+     "en": "April 19, 2026",
+     "zh": "2026 年 4 月 19 日"
+    },
+    "slug": "a-painful-decision-rewriting-claude-lobot-119"
+   },
+   {
+    "title": {
+     "en": "Make the Bypass Impossible, Not Just Discouraged",
+     "zh": "讓繞過不可能，而不只是不建議"
+    },
+    "sub": {
+     "en": "My notes on agent governance: the disciplined path must be the shortest path.",
+     "zh": "我的 Agent 治理心得：紀律的路必須是最短的路。"
+    },
+    "date": {
+     "en": "April 12, 2026",
+     "zh": "2026 年 4 月 12 日"
+    },
+    "slug": "make-the-bypass-impossible-not-just-discouraged-117"
+   },
+   {
+    "title": {
+     "en": "From Mesh Collapse to 316 PASS",
+     "zh": "從 Mesh 崩盤到 316 PASS"
+    },
+    "sub": {
+     "en": "How I manage AI Agents the way I manage a company.",
+     "zh": "我怎麼用管公司的方式管 AI Agent"
+    },
+    "date": {
+     "en": "March 22, 2026",
+     "zh": "2026 年 3 月 22 日"
+    },
+    "slug": "from-mesh-collapse-to-316-pass-116"
+   },
+   {
+    "title": {
+     "en": "2026, I'm Coming Back to Code",
+     "zh": "2026，我要回來寫程式了"
+    },
+    "sub": {
+     "en": "From MUD to vibe coding",
+     "zh": "從 MUD 到 vibe coding"
+    },
+    "date": {
+     "en": "February 19, 2026",
+     "zh": "2026 年 2 月 19 日"
+    },
+    "slug": "2026-im-coming-back-to-code-19"
+   }
+  ]
+ },
+ "service": {
+  "heading": {
+   "en": "Organizations and volunteering",
+   "zh": "社團與志工"
+  },
+  "items": [
+   {
+    "title": {
+     "en": "Wizard, later Arch (chief administrator)",
+     "zh": "巫師，後任 Arch（最高管理者）"
+    },
+    "org": {
+     "en": "Doom of the Lost Kingdom, an LPMud online since 1993",
+     "zh": "《失落的國度》（Doom of the Lost Kingdom），1993 年上線的 LPMud"
+    },
+    "body": {
+     "en": [
+      {
+       "p": "A text-based multi-user game online since 1993, with a driver in C and an LPC mudlib on top. In my third year of college I went from player to wizard. I wrote areas and guilds and designed the New Year war events, which 100 to 200 players joined online at once."
+      },
+      {
+       "p": "In 2007 the old FreeBSD server died. We got hold of a machine, moved it into the university dorm and installed Ubuntu, and the senior wizards logged in remotely to fix the build. After that I ran the machine while I kept developing, and became arch, in direct charge of the server. I led seven or eight wizards at a time. We had no Git, so each version was posted on the in-game board for peers and mentors to review. The game later moved to the FluffOS driver and is still up in 2026, with about 100 players online every day."
+      },
+      {
+       "p": "Over those years I came to see that a MUD world is made of boundaries and constraints, and that access control is enforced at runtime."
+      }
+     ],
+     "zh": [
+      {
+       "p": "1993 年上線、到現在還開著的多人文字遊戲，底層是 C 寫的 driver，上層是 LPC 的 mudlib。大三那年我從玩家轉職當巫師，寫區域、公會，設計過年的大型戰爭活動，同時在線一兩百位玩家。"
+      },
+      {
+       "p": "2007 年舊的 FreeBSD 主機掛了。我們湊了一台機器搬回中央的宿舍裝上 Ubuntu，資深巫師遠端進來把編譯問題修好，伺服器才又跑起來。之後我邊管機器邊開發，當到 arch，直接管 server。我帶過七八個巫師一起開發，那時候沒有 Git，版本要貼在告示牌上公告，給同級和導師 review。後來遊戲改用 FluffOS driver，2026 年還開著，每天同時在線大約 100 人。"
+      },
+      {
+       "p": "那幾年我慢慢明白，MUD 的世界是邊界和約束構成的，權限控制靠的是 runtime 驗證。"
+      }
+     ]
+    }
+   },
+   {
+    "title": {
+     "en": "President (19th term)",
+     "zh": "社長（第 19 屆）"
+    },
+    "org": {
+     "en": "NCUGF, National Central University",
+     "zh": "國立中央大學 NCUGF"
+    },
+    "body": {
+     "en": [
+      {
+       "p": "NCUGF is a student-run volunteer organization at National Central University, with 200+ active members and more than 5,000 since it was founded. I was elected its 19th president. Each year, in the summer and winter breaks, we planned and ran more than 10 camps for school children in suburban and rural communities. The organization is still active, and new volunteers join every year."
+      }
+     ],
+     "zh": [
+      {
+       "p": "NCUGF 是中央大學學生自己辦的志願服務社團，活躍社員 200 多人，創社以來累計超過 5,000 人，我當選第 19 屆社長。每年寒暑假我們替郊區和偏鄉的學童規劃並舉辦 10 多梯營隊。社團現在還在運作，每年都有新的志工加入。"
+      }
+     ]
+    }
+   },
+   {
+    "title": {
+     "en": "Senior Member",
+     "zh": "資深會員"
+    },
+    "org": {
+     "en": "CASPAF",
+     "zh": "CASPAF"
+    },
+    "period": {
+     "en": "Dec 2008 to Present",
+     "zh": "2008 年 12 月至今"
+    }
+   }
+  ]
+ },
+ "competencies": {
+  "heading": {
+   "en": "Core competencies",
+   "zh": "核心能力"
+  },
+  "items": [
+   {
+    "en": "Security operations (SIEM, SOC/MDR, EDR)",
+    "zh": "資安維運（SIEM、SOC/MDR、EDR）"
+   },
+   {
+    "en": "Identity and access (Entra ID, Conditional Access, MFA, PIM)",
+    "zh": "身分與存取（Entra ID、條件式存取、MFA、PIM）"
+   },
+   {
+    "en": "Microsoft 365 (Intune, SharePoint Online, Teams)",
+    "zh": "Microsoft 365（Intune、SharePoint Online、Teams）"
+   },
+   {
+    "en": "Incident response and recovery",
+    "zh": "事件應變與復原"
+   },
+   {
+    "en": "Security policy and awareness",
+    "zh": "資安政策與意識訓練"
+   },
+   {
+    "en": "Vendor evaluation",
+    "zh": "廠商評估"
+   },
+   {
+    "en": "ERP (Dynamics NAV)",
+    "zh": "ERP（Dynamics NAV）"
+   },
+   {
+    "en": "MES and OEE",
+    "zh": "MES 與 OEE"
+   },
+   {
+    "en": "CRM (Salesforce)",
+    "zh": "CRM（Salesforce）"
+   },
+   {
+    "en": "BI and KPI design (Domo)",
+    "zh": "BI 與 KPI 設計（Domo）"
+   },
+   {
+    "en": "AI agent governance",
+    "zh": "AI Agent 治理"
+   }
+  ]
+ },
+ "employers": "generic"
 }
