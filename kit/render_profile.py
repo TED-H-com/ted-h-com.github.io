@@ -70,6 +70,8 @@ def display_name(project: dict, lang: str) -> str:
 
 
 def badges(project: dict) -> str:
+    if not R.source_is_public(project):
+        return "<code>Private source / 原始碼不公開</code>"
     repo, name = H.project_repo(project), html.escape(project["name"], quote=True)
     out = [f'<a href="{GH}/{repo}/stargazers"><img alt="{name} stars" '
            f'src="https://img.shields.io/github/stars/{repo}?{BADGE}&amp;label=stars"></a>']
@@ -124,7 +126,9 @@ def row(project: dict, lang: str) -> str:
     status = H.STATUS[project["status"]][lang]
     chip = status.upper() if lang == "en" else status
     stack = " ".join(f"<code>{html.escape(part.strip())}</code>" for part in project["stack"].split("·"))
-    links = [f'<a href="{page}">{t["page"]}</a>', f'<a href="{GH}/{H.project_repo(project)}">{t["source"]}</a>']
+    links = [f'<a href="{page}">{t["page"]}</a>']
+    if R.source_is_public(project):
+        links.append(f'<a href="{GH}/{H.project_repo(project)}">{t["source"]}</a>')
     for link in project.get("links", []):
         links.append(f'<a href="{html.escape(absolute(pick(link["href"], lang)), quote=True)}">{html.escape(pick(link["label"], lang))} ↗</a>')
     return f"""  <tr>
@@ -144,7 +148,11 @@ def row(project: dict, lang: str) -> str:
 def readme_block(hub: dict, lang: str) -> str:
     t = TEXT[lang]
     count = sum(len(g["projects"]) for g in hub["groups"])
-    parts = [START, NOTE, "", t["intro"].replace("{count}", str(count))]
+    intro = t["intro"]
+    if any(not R.source_is_public(p) for g in hub["groups"] for p in g["projects"]):
+        intro = {"en": "Browse {count} projects in English or Traditional Chinese. Each page lists the project’s status and source availability.",
+                 "zh": "這 {count} 個專案都有中英雙語介紹頁，列出目前進度與原始碼開放情形。"}[lang]
+    parts = [START, NOTE, "", intro.replace("{count}", str(count))]
     for group in hub["groups"]:
         kicker = group["kicker"][lang].replace(" · ", " / ")
         parts += ["", f'<p><img src="./assets/profile-group-{group["id"]}-{lang}.svg" width="100%" alt="{html.escape(kicker, quote=True)}"></p>', "",
@@ -186,7 +194,8 @@ def directory(hub: dict) -> str:
                 page = absolute(H.project_pages(p)[lang])
                 name = display_name(p, lang).replace("|", "\\|")
                 line = p["line"][lang].replace("|", "\\|")
-                rows.append(f"| **[{name}]({page})** · [{t['source']}]({GH}/{H.project_repo(p)}) | {line} | "
+                source_link = f" · [{t['source']}]({GH}/{H.project_repo(p)})" if R.source_is_public(p) else ""
+                rows.append(f"| **[{name}]({page})**{source_link} | {line} | "
                             f"{H.STATUS[p['status']][lang]} |")
         sections.append("\n".join(head + rows))
     return NOTE + "\n\n" + "\n\n---\n\n".join(sections) + "\n"
@@ -196,6 +205,8 @@ def pointer(project: dict) -> str:
     pages = {lang: absolute(H.project_pages(project)[lang]) for lang in ("en", "zh")}
     shown = pages["en"].removeprefix("https://").rstrip("/")
     source = f"{GH}/{H.project_repo(project)}"
+    source_en = f"[Source on GitHub]({source}) · " if R.source_is_public(project) else ""
+    source_zh = f"[GitHub 原始碼]({source}) · " if R.source_is_public(project) else ""
     return f"""{NOTE}
 
 <a id="english"></a>
@@ -204,7 +215,7 @@ def pointer(project: dict) -> str:
 
 This write-up moved to the project's own page: **[{shown}]({pages["en"]})**, in English and Traditional Chinese.
 
-[Source on GitHub]({source}) · [All projects]({TEXT["en"]["hub"]}) · [Profile](../README.md)
+{source_en}[All projects]({TEXT["en"]["hub"]}) · [Profile](../README.md)
 
 <a id="traditional-chinese"></a>
 
@@ -212,7 +223,7 @@ This write-up moved to the project's own page: **[{shown}]({pages["en"]})**, in 
 
 這份介紹已經搬到專案自己的頁面：**[{shown}]({pages["zh"]})**，中英文都有。
 
-[GitHub 原始碼]({source}) · [全部專案]({TEXT["zh"]["hub"]}) · [個人首頁](../README.zh-TW.md)
+{source_zh}[全部專案]({TEXT["zh"]["hub"]}) · [個人首頁](../README.zh-TW.md)
 """
 
 

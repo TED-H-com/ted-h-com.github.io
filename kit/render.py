@@ -151,9 +151,15 @@ def walk_strings(node, path="$"):
                 stack.append((curr_node[index], f"{curr_path}[{index}]"))
 
 
+def source_is_public(project: dict) -> bool:
+    return project.get("source_visibility", "public") == "public"
+
+
 def validate(page: dict) -> list[str]:
     """Validates the schema and values in page.json against kit rules."""
     problems: list[str] = []
+    if page.get("source_visibility", "public") not in ("public", "private"):
+        problems.append("$.source_visibility: use public or private")
     for path, text in walk_strings(page):
         for char, name in BANNED_DASHES.items():
             if char in text:
@@ -711,6 +717,7 @@ def render_page(page: dict, assets: dict) -> str:
     repo = page["repo"]
     slug = page["slug"]
     gh = f"https://github.com/{repo}"
+    public_source = source_is_public(page)
     url = f"{site_root_for(page)}/{slug}/"
     name = page["name"]
     title_en = f'{name} · {text_of(page["title"], "en")}'
@@ -892,11 +899,11 @@ def render_page(page: dict, assets: dict) -> str:
     )
 
     # footer links
-    links = [f'<a href="{href(gh)}">GitHub</a>']
+    links = [f'<a href="{href(gh)}">GitHub</a>'] if public_source else []
     for link in page.get("links", []):
         links.append(anchor(link))
     lic = page.get("license") or {}
-    if lic.get("href"):
+    if lic.get("href") and (public_source or lic["href"].startswith("http")):
         lic_href = lic["href"] if lic["href"].startswith("http") else f'{gh}/blob/{page.get("default_branch", "main")}/{lic["href"]}'
         links.append(f'<a href="{href(lic_href)}">{bi(lic.get("label", {"en": "License", "zh": "授權"}))}</a>')
     links.append('<a href="https://www.ted-h.com">ted-h.com</a>')
@@ -912,7 +919,10 @@ def render_page(page: dict, assets: dict) -> str:
         "author": {"@type": "Person", "name": "Ted Huang", "url": "https://www.ted-h.com"},
         "url": url,
     }
-    if page.get("language"):
+    if not public_source:
+        head_ld["@type"] = "SoftwareApplication"
+        del head_ld["codeRepository"]
+    if page.get("language") and public_source:
         head_ld["programmingLanguage"] = page["language"]
     if lic.get("spdx"):
         head_ld["license"] = f"https://spdx.org/licenses/{lic['spdx']}.html"
@@ -921,6 +931,8 @@ def render_page(page: dict, assets: dict) -> str:
     if page.get("flows"):
         flow_head = '<link rel="stylesheet" href="flow.css">\n<script src="flow.js" defer></script>\n'
     nav_html = "".join(nav_items)
+    source_nav = (f'<a class="github-link" href="{href(gh)}">{GITHUB_SVG}<span>GitHub</span></a>'
+                  if public_source else bi({"en": "Private source", "zh": "原始碼不公開"}))
     parts = place_flows(parts, page)
     body = "\n".join(parts)
     return f"""<!doctype html>
@@ -956,7 +968,7 @@ def render_page(page: dict, assets: dict) -> str:
 <nav class="site-nav" id="site-navigation" aria-label="Primary">
 {nav_html}
 <div class="language-switch" role="group" aria-label="Language / 語言"><button type="button" data-language="en" aria-pressed="true">EN</button><button type="button" data-language="zh" aria-pressed="false">繁中</button></div>
-<a class="github-link" href="{href(gh)}">{GITHUB_SVG}<span>GitHub</span></a>
+{source_nav}
 </nav>
 </div></header>
 <main id="main">

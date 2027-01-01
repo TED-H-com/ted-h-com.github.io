@@ -71,6 +71,8 @@ def validate(hub: dict) -> list[str]:
             for key in ("slug", "name", "mark", "palette", "line", "stack", "status"):
                 if key not in project:
                     problems.append(f"{slug}: missing {key}")
+            if project.get("source_visibility", "public") not in ("public", "private"):
+                problems.append(f"{slug}: source_visibility must be public or private")
             if project.get("status") not in STATUS:
                 problems.append(f"{slug}: status must be one of {sorted(STATUS)}")
             if "repo" in project:
@@ -177,7 +179,10 @@ def render_card(project: dict) -> str:
     status_html = R.bi(STATUS[status], "span", f"project-status{' is-active' if status == 'active' else ''}")
     name = {"en": project["name"], "zh": project.get("name_zh", project["name"])}
     links = [per_lang_link(urls, {"en": "Project page →", "zh": "專案介紹 →"})]
-    links.append(f'<a href="https://github.com/{project_repo(project)}">GitHub</a>')
+    if R.source_is_public(project):
+        links.append(f'<a href="https://github.com/{project_repo(project)}">GitHub</a>')
+    else:
+        links.append(R.bi({"en": "Private source", "zh": "原始碼不公開"}))
     for link in project.get("links", []):
         links.append(R.anchor(link))
     return (
@@ -292,8 +297,9 @@ def render_hub(hub: dict) -> str:
         "description": desc_en,
         "author": {"@type": "Person", "name": "Ted Huang", "url": "https://www.ted-h.com"},
         "hasPart": [
-            {"@type": "SoftwareSourceCode", "name": p["name"], "url": absolute(project_pages(p)["en"]),
-             "codeRepository": f"https://github.com/{project_repo(p)}"}
+            ({"@type": "SoftwareSourceCode", "name": p["name"], "url": absolute(project_pages(p)["en"]),
+              "codeRepository": f"https://github.com/{project_repo(p)}"} if R.source_is_public(p) else
+             {"@type": "SoftwareApplication", "name": p["name"], "url": absolute(project_pages(p)["en"])})
             for g in groups for p in g["projects"]
         ],
     }

@@ -90,6 +90,23 @@ short `flow` list has two to four steps; stats two to four items. Animated
 diagrams are the separate `flows` list below. A worked example lives at
 [`openclaw-hermes-watcher/site/page.json`](https://github.com/teddashh/openclaw-hermes-watcher/blob/main/site/page.json).
 
+## Public pages for private source
+
+Set `"source_visibility": "private"` in a project's `site/page.json` and its
+`hub.json` project entry when the product page is public but its repository is
+private. Omitted means `public`; other values fail validation. The renderer
+labels the source as private and omits generated repository links, source
+structured metadata, repository-relative license links and profile badges.
+Public project output is unchanged.
+
+This controls presentation, not repository permissions or access to assets.
+Keep the repository private, publish only reviewed static files, and check any
+explicit links or `pages_extra` entries before deployment. The public hub may
+host an approved static project directory when private-repository Pages is
+unavailable; use the same case-sensitive project path.
+
+Run `python3 -m unittest discover -s kit -p 'test_*.py'` for visibility checks.
+
 ## Animated flow diagrams (`flows`)
 
 Optional. A page that omits `flows` renders the same HTML and CSS as before,
