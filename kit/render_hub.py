@@ -36,6 +36,7 @@ sys.path.insert(0, str(KIT))
 
 import render as R  # noqa: E402
 import render_experience as XP  # noqa: E402
+import showcase  # noqa: E402
 
 SITE_ROOT = R.SITE_ROOT
 HUB_URL = f"{SITE_ROOT}/"
@@ -73,6 +74,9 @@ def validate(hub: dict) -> list[str]:
                     problems.append(f"{slug}: missing {key}")
             if project.get("source_visibility", "public") not in ("public", "private"):
                 problems.append(f"{slug}: source_visibility must be public or private")
+            if "hosted" in project and (project["hosted"] is not True or R.source_is_public(project)
+                    or not showcase.SLUG.fullmatch(slug or "") or "page" in project):
+                problems.append(f"{slug}: hosted requires a private project with a local page")
             if project.get("status") not in STATUS:
                 problems.append(f"{slug}: status must be one of {sorted(STATUS)}")
             if "repo" in project:
@@ -134,7 +138,7 @@ def project_pages(project: dict) -> dict:
     if isinstance(page, str):
         return {"en": page, "zh": page}
     root = R.site_root_for(project)
-    base = "" if root == SITE_ROOT else root
+    base = "" if root == SITE_ROOT or project.get("hosted") else root
     return {"en": f"{base}/{slug}/", "zh": f"{base}/{slug}/?lang=zh-TW"}
 
 
@@ -147,6 +151,8 @@ def moved_pages(hub: dict) -> dict:
     moved = {}
     for group in hub["groups"]:
         for project in group["projects"]:
+            if project.get("hosted"):
+                continue
             root = R.site_root_for(project)
             if "page" in project:
                 # A custom language route can still live on the project's Pages
@@ -487,6 +493,10 @@ def main(argv: list[str]) -> int:
             return 1
     hub["_experience"] = bool(xp)
     page = render_hub(hub)
+    # Both the organization and personal hosts rebuild site/ from kit/ inputs.
+    # Check the entire bundle before replacing the previous rendered site.
+    hosted = {p["slug"]: showcase.collect(KIT / "showcases" / p["slug"], p)
+              for group in hub["groups"] for p in group["projects"] if p.get("hosted")}
     if check_only:
         print("hub.json: ok (check only)")
         return 0
@@ -516,6 +526,8 @@ def main(argv: list[str]) -> int:
         (site / "experience" / "index.html").write_text(XP.render_experience(hub, xp, SITE_ROOT), encoding="utf-8")
         for name in XP.DRAWING_FILES:
             shutil.copyfile(root / "kit" / "experience" / name, site / "experience" / name)
+    for slug, files in hosted.items():
+        showcase.write(site / slug, files)
     moved = moved_pages(hub)
     if moved:
         origins = {slug: origin for slug, (_, origin) in sorted(moved.items())}

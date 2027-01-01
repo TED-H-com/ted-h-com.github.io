@@ -30,7 +30,11 @@ class ProfileThemeTests(unittest.TestCase):
                         row = P.row(project, lang)
                         status = P.H.STATUS[project['status']][lang]
                         self.assertIn(status.upper() if lang == 'en' else status, row)
-                        self.assertIn(P.H.project_repo(project), row)
+                        if project.get("source_visibility") == "private":
+                            self.assertNotIn(P.H.project_repo(project), row)
+                            self.assertIn(P.H.project_pages(project)[lang], row)
+                        else:
+                            self.assertIn(P.H.project_repo(project), row)
 
     def test_chrome_preserves_identity_and_existing_production_claim(self):
         original = '## In production.\n\nExisting production description.\n<code>LIVE / MULTI-AI</code>\nhttps://teddashh.github.io/github-profile-summary-cards/teddashh/en/card-medium-light.svg\n'
