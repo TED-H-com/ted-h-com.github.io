@@ -234,7 +234,7 @@ def outputs(hub: dict, profile: Path) -> dict[Path, str]:
         files[path] = profile_chrome(splice(path.read_text(encoding="utf-8"), readme_block(hub, lang), path), lang)
         for group in hub["groups"]:
             files[profile / "assets" / f'profile-group-{group["id"]}-{lang}.svg'] = section_svg(group["kicker"][lang], group["summary"][lang])
-        titles = {"en": (("production", "In production", "Ai-Sister Web · Multi-AI workflows"), ("public", "Public work", "Open-source projects · Verified destinations")), "zh": (("production", "正在線上運作", "Ai-Sister Web · 多 AI 工作流程"), ("public", "公開作品", "開源專案 · 已確認的專案連結"))}
+        titles = {"en": (("production", "In production", "Ai-Sister Web · Multi-AI workflows"), ("public", "Public work", "Software projects · Bilingual guides")), "zh": (("production", "正在線上運作", "Ai-Sister Web · 多 AI 工作流程"), ("public", "公開作品", "軟體專案 · 中英雙語介紹"))}
         for key, title, subtitle in titles[lang]:
             files[profile / "assets" / f"profile-section-{key}-{lang}.svg"] = section_svg(title, subtitle)
     files[profile / "projects" / "README.md"] = directory(hub)

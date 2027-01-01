@@ -1,3 +1,4 @@
+import gzip
 import unittest
 from pathlib import Path
 from html.parser import HTMLParser
@@ -24,8 +25,26 @@ class TestPerformance(unittest.TestCase):
         for f in site_dir.rglob('*.css'):
             self.assertLess(f.stat().st_size, MAX_CSS, f"CSS bundle {f.name} exceeds {MAX_CSS} bytes")
 
+        # The interactive demo is an independently loaded application. Only
+        # its hashed chunks use the app budget. All kit pages, including the
+        # introduction, retain the original source size limit.
+        demo = site_dir / "Line-Shop" / "demo" / "assets"
+        raw = compressed = 0
         for f in site_dir.rglob('*.js'):
-            self.assertLess(f.stat().st_size, MAX_JS, f"JS bundle {f.name} exceeds {MAX_JS} bytes")
+            if f.parent == demo:
+                data = f.read_bytes()
+                transfer = len(gzip.compress(data, compresslevel=9))
+                self.assertLess(len(data), 240 * 1024, f.name)
+                self.assertLess(transfer, 80 * 1024, f.name)
+                raw += len(data)
+                compressed += transfer
+            else:
+                self.assertLess(f.stat().st_size, MAX_JS, f"JS bundle {f.name} exceeds {MAX_JS} bytes")
+        self.assertGreater(raw, 0)
+        self.assertLess(raw, 1536 * 1024)
+        self.assertLess(compressed, 512 * 1024)
+        for html in (site_dir / "index.html", site_dir / "Line-Shop/index.html"):
+            self.assertNotIn("demo/assets/", html.read_text())
 
     def test_lazy_loading(self):
         """Check that images use lazy loading (except for logos/heroes)."""

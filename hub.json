@@ -2,27 +2,27 @@
   "name": "Ted Huang",
   "mark": "TH",
   "palette": "lime",
-  "verified": "2026-12-29",
+  "verified": "2027-01-01",
   "title": {
-    "en": "Open-source projects",
-    "zh": "開源專案"
+    "en": "Software projects",
+    "zh": "軟體專案"
   },
   "description": {
-    "en": "{count} public projects by Ted Huang: AI workflows, agent operations, security and creative tools. English and Traditional Chinese introductions with current project status.",
-    "zh": "Ted Huang 的 {count} 個公開專案：多 AI 工作流程、agent 維運、資安與創作工具。中英雙語介紹，依各專案目前進度更新。"
+    "en": "Explore {count} projects by Ted Huang, from AI workflows and security tools to a self-hosted shop for LINE orders. Each project has an English and Traditional Chinese guide.",
+    "zh": "Ted Huang 的 {count} 個專案涵蓋 AI 工作流程、資安工具與 LINE 團購商店範本，每個專案都有中英雙語介紹。"
   },
   "hero": {
     "eyebrow": {
-      "en": "Ted Huang · Open source",
-      "zh": "Ted Huang · 開源作品"
+      "en": "Ted Huang · Project directory",
+      "zh": "Ted Huang · 專案目錄"
     },
     "headline": {
-      "en": "Working software, <em>built in the open.</em>",
-      "zh": "能用的軟體，<em>公開打造。</em>"
+      "en": "Software for <em>everyday work.</em>",
+      "zh": "為<em>日常工作</em>寫的軟體"
     },
     "lede": {
-      "en": "{count} public projects: AI workflows, desktop memory, agent operations, security and creative tools. Each project has its own introduction, current scope and next step.",
-      "zh": "{count} 個公開專案：多 AI 工作流程、桌面記憶、agent 維運、資安與創作工具。每個專案都有自己的介紹、目前能做的事與開始方式。"
+      "en": "Explore {count} projects for running AI tools, managing devices, checking security or taking group orders. Each page shows what works today and how to get started.",
+      "zh": "從 AI 工具、裝置管理、資安檢查到團購接單，這 {count} 個專案各有自己的介紹頁，說明現有功能和使用方式。"
     },
     "primary": {
       "href": "#ai-tools",
@@ -45,8 +45,8 @@
         "zh": "每頁都寫明目前狀態"
       },
       {
-        "en": "Source on GitHub",
-        "zh": "原始碼都在 GitHub"
+        "en": "Source availability on each page",
+        "zh": "各頁標明原始碼開放情形"
       }
     ]
   },
@@ -54,8 +54,8 @@
     {
       "value": "{count}",
       "label": {
-        "en": "public projects",
-        "zh": "個公開專案"
+        "en": "project guides",
+        "zh": "份專案介紹"
       }
     },
     {
@@ -380,16 +380,16 @@
         "zh": "二十年 IT 經驗，做成工具。"
       },
       "intro": {
-        "en": "Security checks, machine control, AI governance, and awareness training that come from running real company systems.",
-        "zh": "從實際維運公司系統累積出來的資安檢查、機器管控、AI 治理與資安意識教材。"
+        "en": "Manage devices, check security, or follow a group order from buyer confirmation through delivery.",
+        "zh": "管理裝置、檢查資安，或從買家確認一路追蹤團購訂單到交付。"
       },
       "title_short": {
         "en": "Security and IT",
         "zh": "資安與 IT"
       },
       "summary": {
-        "en": "AI governance, control plane, scanner, VPN, training",
-        "zh": "AI 治理、控制平面、掃描、VPN、訓練"
+        "en": "Device management, security, shop operations",
+        "zh": "裝置管理、資安、商店營運"
       },
       "projects": [
         {
@@ -475,6 +475,29 @@
               "label": {
                 "en": "Live demo",
                 "zh": "線上示範"
+              }
+            }
+          ]
+        },
+        {
+          "slug": "Line-Shop",
+          "name": "Line-Shop",
+          "mark": "LS",
+          "palette": "moss",
+          "status": "active",
+          "source_visibility": "private",
+          "hosted": true,
+          "line": {
+            "en": "A self-hosted WooCommerce template for LINE group orders. Buyers confirm their items and delivery details. The shop can match payments and track fulfillment on the same order.",
+            "zh": "給 LINE 團購店家的自架商店範本。買家確認品項與配送資料後，店家在同一張 WooCommerce 訂單上核對收款、追蹤交付。"
+          },
+          "stack": "WordPress · WooCommerce · LINE",
+          "links": [
+            {
+              "href": "/Line-Shop/demo/",
+              "label": {
+                "en": "Read-only demo",
+                "zh": "唯讀展示"
               }
             }
           ]
