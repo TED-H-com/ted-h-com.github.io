@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](README.zh-TW.md)
 
-The directory of Ted Huang's 23 original public projects, with current scope, status and links, reviewed on 23 October 2026.
+Explore 23 software projects by Ted Huang. Each guide describes the current scope, source availability and how to get started.
 
 **Live:** https://ted-h-com.github.io/ · **Personal mirror:** https://teddashh.github.io/
 
@@ -19,6 +19,8 @@ The directory of Ted Huang's 23 original public projects, with current scope, st
 This repository is the canonical source; the personal hub mirrors it. Most project repositories keep `site/page.json` and use the kit to build their own Pages site under `https://ted-h-com.github.io/<repo>/`. Projects with custom websites keep their own build process; explicit `page` links in `hub.json` preserve their language routes. `freeworkshop-issue-assets` remains under the personal account.
 
 The hub hosts the directory and redirects from older project URLs. Kit pages are static and remember the reader's language choice on the same origin; custom project sites may have different language and asset behavior.
+
+The hub also serves the [Line-Shop template](https://ted-h-com.github.io/Line-Shop/) and its [read-only demo](https://ted-h-com.github.io/Line-Shop/demo/). The demo uses sample records and runs entirely in the browser. The application repository stays private.
 
 ## Validation
 

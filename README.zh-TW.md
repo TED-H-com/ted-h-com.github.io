@@ -2,7 +2,7 @@
 
 [English](README.md) · **繁體中文**
 
-收錄 Ted Huang 的 23 個原創公開專案，整理目前範圍、進度和入口；最近核對日期為 2026 年 10 月 23 日。
+收錄 Ted Huang 的 23 個軟體專案，提供中英雙語介紹、目前進度與原始碼開放情形。
 
 **網站：** https://ted-h-com.github.io/?lang=zh-TW · **個人鏡像：** https://teddashh.github.io/?lang=zh-TW
 
@@ -18,6 +18,8 @@
 這個 repo 是主要來源，個人帳號的目錄會同步內容。多數專案以自己的 `site/page.json` 和工具組產生介紹頁，發布於 `https://ted-h-com.github.io/<repo>/`。有自訂網站的專案沿用自己的建置流程；`hub.json` 的 `page` 欄位保留各站正確的語言路徑。`freeworkshop-issue-assets` 仍在個人帳號下。
 
 總目錄也保留舊專案網址的轉址。工具組產生的頁面是靜態檔，同網域會記住讀者的語言選擇；各專案的自訂網站可以有不同的語言和素材處理方式。
+
+總目錄也提供 [Line-Shop 商店範本](https://ted-h-com.github.io/Line-Shop/?lang=zh-TW)與[唯讀展示](https://ted-h-com.github.io/Line-Shop/demo/)。展示只使用範例資料，整個流程在瀏覽器內執行。應用程式原始碼維持私有。
 
 ## 驗證
 

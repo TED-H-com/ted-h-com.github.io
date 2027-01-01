@@ -90,6 +90,41 @@ short `flow` list has two to four steps; stats two to four items. Animated
 diagrams are the separate `flows` list below. A worked example lives at
 [`openclaw-hermes-watcher/site/page.json`](https://github.com/teddashh/openclaw-hermes-watcher/blob/main/site/page.json).
 
+## Public pages for private source
+
+Set `"source_visibility": "private"` in a project's `site/page.json` and its
+`hub.json` project entry when the product page is public but its repository is
+private. Omitted means `public`; other values fail validation. The renderer
+labels the source as private and omits generated repository links, source
+structured metadata, repository-relative license links and profile badges.
+Public project output is unchanged.
+
+Keep the repository private and review every public asset, including recorded
+data and explicit links. The visibility field only controls presentation.
+
+### Hosting a reviewed offline demo
+
+For a private project with a static demo, set `"hosted": true` on its hub
+entry. Both hosts will serve the same case-sensitive path. The personal
+mirror rebuilds from `kit/` and `hub.json`, so keep the reviewed input under
+`kit/showcases/<slug>/`. The generated `site/` directory is replaced on every
+build.
+
+```sh
+python3 kit/render.py /path/to/project
+python3 kit/showcase.py /path/to/project
+python3 kit/render_hub.py .
+python3 kit/render_profile.py /path/to/profile
+python3 -m unittest discover kit
+node --test kit/flow.test.js
+```
+
+The importer follows only static kit files, referenced PNG screenshots, and
+the offline demo entry point and its hashed JavaScript and CSS chunks. It
+rejects linked files, missing assets, source map references, repository
+links, and demos without the required network and form restrictions. Review
+the resulting changes under both `kit/showcases/` and `site/` before committing.
+
 ## Animated flow diagrams (`flows`)
 
 Optional. A page that omits `flows` renders the same HTML and CSS as before,
